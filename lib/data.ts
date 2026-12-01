@@ -17,8 +17,8 @@ export const companyInfo = {
     productsDelivered: "10M+",
   },
   factory: {
-    area: "50,000",
-    workers: "300+",
+    area: "5,000",
+    workers: "100",
     productionLines: "10+",
     qualityRate: "98%",
   },
