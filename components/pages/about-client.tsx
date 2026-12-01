@@ -23,14 +23,14 @@ interface AboutClientProps {
   locale: string
 }
 
-/** 品牌发展历程（30+ 年）*/
+/** 品牌发展历程 */
 const MILESTONES = [
-  { year: "1990", title: "Workshop Founded", desc: "Established in Chaozhou as a family-run ceramic workshop, laying the foundation of our craftsmanship heritage." },
-  { year: "2008", title: "Automated Production", desc: "Introduced our first automated production lines, scaling capacity for international wholesale partners." },
-  { year: "2012", title: "Global Certifications", desc: "Secured EU LFGB and US FDA certifications, opening access to regulated overseas markets." },
-  { year: "2015", title: "OEM/ODM Division", desc: "Built a dedicated foreign-trade team to deliver tailored OEM/ODM programs for global brands." },
-  { year: "2022", title: "Company Registered", desc: "ADA Ceramics was registered in 2022, building on a family ceramic workshop heritage dating back to 1990." },
-  { year: "2024", title: "30+ Years Strong", desc: "Trusted by clients in 50+ countries, recognised for consistent quality and dependable delivery." },
+  { year: "1990", title: "Family Workshop Established", desc: "A small family-run ceramic workshop founded in Chaozhou. We mainly produced ceramic goods for local domestic trading firms and focused on perfecting hand-making, glazing and finishing skills." },
+  { year: "2008", title: "Supply Chain & Quality Learning", desc: "Years of OEM service for local traders helped us master food-grade ceramic standards, order scheduling and kiln production management. We built long-term ties with nearby ceramic factories." },
+  { year: "2012", title: "Getting Familiar with Global Trade Rules", desc: "We started learning international compliance requirements such as FDA, LFGB and packaging standards, preparing for potential overseas business." },
+  { year: "2015", title: "Direct Outreach to Overseas Buyers", desc: "With accumulated product knowledge, we began to contact international buyers independently via B2B platforms and trade shows." },
+  { year: "2022", title: "ADA Ceramics Officially Registered", desc: "Launched our independent brand ADA Ceramics. We formally accept foreign trade orders and provide dedicated ceramic supply chain services for global B2B clients." },
+  { year: "2024", title: "Reliable Custom Ceramic Partner", desc: "We cooperate with audited local kiln partners, offering OEM & ODM customization, quality inspection, documentation and full order follow-up for buyers across the world." },
 ]
 
 /** 企业核心实力 */
@@ -158,24 +158,24 @@ export function AboutClient({ locale }: AboutClientProps) {
         </div>
       </section>
 
-      {/* 3. Brand 30+ Years Development History */}
-      <section className="py-16 lg:py-20 bg-white">
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-14">
-            <p className="text-[#8b7355] font-semibold mb-2">Our Journey</p>
-            <h2 className="font-serif text-2xl sm:text-3xl text-[#1a1a2e] text-balance">
-              30+ Years of Ceramic Heritage
+      {/* 3. Brand Journey Timeline */}
+      <section className="bg-white py-16 lg:py-20">
+        <div className="mx-auto max-w-xl px-4 sm:px-0">
+          <div className="mb-9 text-center sm:mb-10">
+            <p className="mb-1.5 text-xs font-semibold text-[#8b7355]">Our Journey</p>
+            <h2 className="font-serif text-xl text-[#1a1a2e] text-balance sm:text-2xl">
+              Our Growth Timeline
             </h2>
           </div>
-          <ol className="relative border-l-2 border-[#8b7355]/20 ml-3 space-y-10">
+          <ol className="relative ml-2 space-y-5 border-l border-[#8b7355]/25 sm:space-y-6">
             {MILESTONES.map((m) => (
-              <li key={m.year} className="relative pl-8">
-                <span className="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-[#8b7355] ring-4 ring-white" />
-                <div className="flex items-baseline gap-3 flex-wrap">
-                  <span className="font-serif text-xl font-bold text-[#8b7355]">{m.year}</span>
-                  <h3 className="text-lg font-semibold text-[#1a1a2e]">{m.title}</h3>
+              <li key={m.year} className="relative pl-5 sm:pl-6">
+                <span className="absolute -left-[6px] top-[5px] h-3 w-3 rounded-full bg-[#8b7355] ring-4 ring-white" />
+                <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
+                  <span className="font-serif text-sm font-bold text-[#8b7355]">{m.year}</span>
+                  <h3 className="text-sm font-semibold text-[#1a1a2e]">{m.title}</h3>
                 </div>
-                <p className="mt-1.5 text-muted-foreground leading-relaxed">{m.desc}</p>
+                <p className="mt-1 text-xs leading-relaxed text-muted-foreground">{m.desc}</p>
               </li>
             ))}
           </ol>
