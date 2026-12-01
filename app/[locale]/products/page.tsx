@@ -36,25 +36,25 @@ const sellingPoints = [
 const businessSolutions = [
   {
     title: "Hotel & Restaurant Bulk Supplies",
-    href: "/en/dinnerware",
+    href: "/dinnerware",
     image: "/porcelain-tableware-for-hotel-restore.webp",
     alt: "Wholesale porcelain tableware for hotels and restaurants from China - bulk white ceramic plates bowls dinnerware sets for commercial foodservice B2B supplier"
   },
   {
     title: "Amazon & Retail Packaging",
-    href: "/en/dinnerware",
+    href: "/dinnerware",
     image: "/amazon-hotsell-ceramic.webp",
     alt: "Best-selling ceramic tableware for Amazon FBA and retail stores - trending stoneware plates bowls with retail-ready gift box packaging from China factory"
   },
   {
     title: "Wedding & Event Catering",
-    href: "/en/bakeware",
+    href: "/bakeware",
     image: "/ceramic-plates-for-catering-service.webp",
     alt: "Elegant ceramic plates for wedding catering and event services - bulk porcelain dinnerware rental sets for banquets parties from China wholesale supplier"
   },
   {
     title: "Custom Corporate Gifting",
-    href: "/en/table-decor-drinkware",
+    href: "/table-decor-drinkware",
     image: "/ceramic-gift-mug.webp",
     alt: "Custom printed ceramic gift mugs for corporate branding OEM ODM - personalized promotional drinkware with company logo from China manufacturer"
   },
@@ -62,10 +62,10 @@ const businessSolutions = [
 
 // Why choose us
 const whyChooseUs = [
-  { icon: Clock, title: "Family Workshop Roots", href: "/about-us" },
-  { icon: Award, title: "Food-contact Test Reports", href: "/en/dinnerware" },
-  { icon: Package, title: "Flexible MOQ", href: "/en/oem-custom-ceramics" },
-  { icon: Truck, title: "Stock MOQ: 500 pcs", href: "/en/dinnerware" },
+  { icon: Clock, title: "Family Workshop Roots", href: "/about" },
+  { icon: Award, title: "Food-contact Test Reports", href: "/dinnerware" },
+  { icon: Package, title: "Flexible MOQ", href: "/oem-custom-ceramics" },
+  { icon: Truck, title: "Stock MOQ: 500 pcs", href: "/dinnerware" },
 ]
 
 // FAQ
