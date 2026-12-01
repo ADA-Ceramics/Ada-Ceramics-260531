@@ -1,6 +1,6 @@
 import type { Locale } from './config'
 
-export const translations: Record<Locale, Record<string, string>> = {
+export const translations: Record<'en', Record<string, string>> & Partial<Record<Exclude<Locale, 'en'>, Record<string, string>>> = {
   en: {
     // Navigation
     'nav.home': 'Home',
@@ -1935,6 +1935,27 @@ export const translations: Record<Locale, Record<string, string>> = {
     'contact.privacy': 'Inviando questo modulo, accetti la nostra Informativa sulla Privacy. Risponderemo entro 24 ore.',
     'contact.howCanWeHelp': 'Come possiamo aiutarti?',
     'contact.howCanWeHelpPlaceholder': 'Descrivi le tue esigenze, domande o come possiamo assisterti...',
+  },
+  pt: {
+    'about.hero.title2': 'Registada em 2022',
+    'about.story.p1': 'Registada em 2022 em Chaozhou, a ADA CERAMICS dá continuidade a uma oficina familiar de cerâmica fundada em 1990, combinando o artesanato tradicional com padrões modernos de qualidade.',
+    'about.story.p2': 'Ao longo dos anos, crescemos até nos tornarmos uma instalação moderna de 5.000 m², com 100 funcionários qualificados e 3 linhas de produção. O nosso compromisso com a qualidade valeu-nos certificações da FDA, LFGB e de outras entidades internacionais.',
+    'factory.hero.description': 'A nossa unidade de 5.000 m² combina tecnologia de ponta com artesanato tradicional, garantindo que cada peça cumpra os mais elevados padrões.',
+    'factory.team.desc': 'A nossa equipa de 100 funcionários qualificados reúne décadas de experiência no fabrico de cerâmica. De artesãos experientes a engenheiros de qualidade, cada membro da equipa dedica-se à excelência.',
+  },
+  nl: {
+    'about.hero.title2': 'Geregistreerd in 2022',
+    'about.story.p1': 'ADA CERAMICS werd in 2022 geregistreerd in Chaozhou en bouwt voort op een keramiekatelier van de familie dat in 1990 werd opgericht. We combineren traditioneel vakmanschap met moderne kwaliteitsnormen.',
+    'about.story.p2': 'In de loop der jaren zijn we uitgegroeid tot een ultramoderne faciliteit van 5.000 m² met 100 vakbekwame medewerkers en 3 productielijnen. Onze inzet voor kwaliteit heeft ons certificeringen opgeleverd van de FDA, LFGB en andere internationale instanties.',
+    'factory.hero.description': 'Onze faciliteit van 5.000 m² combineert geavanceerde technologie met traditioneel vakmanschap, zodat elk product aan de hoogste normen voldoet.',
+    'factory.team.desc': 'Ons team van 100 vakbekwame medewerkers brengt tientallen jaren ervaring in keramiekproductie samen. Van ervaren ambachtslieden tot kwaliteitstechnici: ieder teamlid streeft naar uitmuntendheid.',
+  },
+  ja: {
+    'about.hero.title2': '2022年設立',
+    'about.story.p1': 'ADA CERAMICSは2022年に中国・潮州で登記され、1990年創業の家族経営の陶磁器工房を基盤に、伝統的な職人技と現代の品質基準を融合しています。',
+    'about.story.p2': '現在は、5,000平方メートルの先進的な施設に100名の熟練スタッフと3つの生産ラインを擁しています。品質への取り組みが評価され、FDA、LFGBなどの国際機関による認証を取得しています。',
+    'factory.hero.description': '5,000平方メートルの工場では、最先端技術と伝統的な職人技を融合し、すべての製品が高い基準を満たすよう製造しています。',
+    'factory.team.desc': '100名の熟練スタッフが、陶磁器製造における豊富な経験を結集しています。熟練職人から品質エンジニアまで、全員が高品質な製品づくりに取り組んでいます。',
   },
 }
 
