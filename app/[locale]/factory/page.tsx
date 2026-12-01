@@ -4,7 +4,7 @@ import type { Metadata } from "next"
 export const metadata: Metadata = {
   title: "ADA Ceramics Factory | China OEM Ceramic Tableware Manufacturing Factory",
   description:
-    "Tour the ADA Ceramics factory: a 46,000 ㎡ certified production base in Chaozhou, China with 13+ lines, 340+ workers, FDA & LFGB compliance, strict QC and full OEM/ODM bulk capacity for global B2B buyers.",
+    "Tour the ADA Ceramics factory in Chaozhou: 5,000 m2, 3 production lines, 50-100 staff. FDA/LFGB test reports with numbers, batch inspection records, OEM/ODM supply.",
 }
 
 export default async function FactoryPage({
