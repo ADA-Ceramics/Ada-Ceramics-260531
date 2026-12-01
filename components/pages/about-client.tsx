@@ -16,6 +16,7 @@ import { SiloBreadcrumb } from "@/components/silo/SiloBreadcrumb"
 import { SiloFaq } from "@/components/silo/SiloFaq"
 import { SiloCrossLinks } from "@/components/silo/SiloCrossLinks"
 import type { SiloFaqItem } from "@/lib/silo/config"
+import { locales, t } from "@/lib/i18n"
 
 const SITE_URL = "https://www.adaceramics.com"
 
@@ -24,14 +25,8 @@ interface AboutClientProps {
 }
 
 /** 品牌发展历程 */
-const MILESTONES = [
-  { year: "1990", title: "Family Workshop Established", desc: "A small family-run ceramic workshop founded in Chaozhou. We mainly produced ceramic goods for local domestic trading firms and focused on perfecting hand-making, glazing and finishing skills." },
-  { year: "2008", title: "Supply Chain & Quality Learning", desc: "Years of OEM service for local traders helped us master food-grade ceramic standards, order scheduling and kiln production management. We built long-term ties with nearby ceramic factories." },
-  { year: "2012", title: "Getting Familiar with Global Trade Rules", desc: "We started learning international compliance requirements such as FDA, LFGB and packaging standards, preparing for potential overseas business." },
-  { year: "2015", title: "Direct Outreach to Overseas Buyers", desc: "With accumulated product knowledge, we began to contact international buyers independently via B2B platforms and trade shows." },
-  { year: "2022", title: "ADA Ceramics Officially Registered", desc: "Launched our independent brand ADA Ceramics. We formally accept foreign trade orders and provide dedicated ceramic supply chain services for global B2B clients." },
-  { year: "2024", title: "Reliable Custom Ceramic Partner", desc: "We cooperate with audited local kiln partners, offering OEM & ODM customization, quality inspection, documentation and full order follow-up for buyers across the world." },
-]
+const MILESTONES = ["1990", "2008", "2012", "2015", "2022", "2024"]
+
 
 /** 企业核心实力 */
 const STRENGTHS = [
@@ -96,6 +91,7 @@ const FAQS: SiloFaqItem[] = [
 ]
 
 export function AboutClient({ locale }: AboutClientProps) {
+  const timelineLocale = locales.find((supportedLocale) => supportedLocale === locale) ?? "en"
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -159,23 +155,23 @@ export function AboutClient({ locale }: AboutClientProps) {
       </section>
 
       {/* 3. Brand Journey Timeline */}
-      <section className="bg-white py-16 lg:py-20">
+      <section className="notranslate bg-white py-16 lg:py-20" translate="no">
         <div className="mx-auto max-w-xl px-4 sm:px-0">
           <div className="mb-9 text-center sm:mb-10">
-            <p className="mb-1.5 text-xs font-semibold text-[#8b7355]">Our Journey</p>
+            <p className="mb-1.5 text-xs font-semibold text-[#8b7355]">{t(timelineLocale, "about.journey.eyebrow")}</p>
             <h2 className="font-serif text-xl text-[#1a1a2e] text-balance sm:text-2xl">
-              Our Growth Timeline
+              {t(timelineLocale, "about.journey.heading")}
             </h2>
           </div>
           <ol className="relative ml-2 space-y-5 border-l border-[#8b7355]/25 sm:space-y-6">
-            {MILESTONES.map((m) => (
-              <li key={m.year} className="relative pl-5 sm:pl-6">
+            {MILESTONES.map((year) => (
+              <li key={year} className="relative pl-5 sm:pl-6">
                 <span className="absolute -left-[6px] top-[5px] h-3 w-3 rounded-full bg-[#8b7355] ring-4 ring-white" />
                 <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
-                  <span className="font-serif text-sm font-bold text-[#8b7355]">{m.year}</span>
-                  <h3 className="text-sm font-semibold text-[#1a1a2e]">{m.title}</h3>
+                  <span className="font-serif text-sm font-bold text-[#8b7355]">{year}</span>
+                  <h3 className="text-sm font-semibold text-[#1a1a2e]">{t(timelineLocale, `about.journey.${year}.title`)}</h3>
                 </div>
-                <p className="mt-1 text-xs leading-relaxed text-muted-foreground">{m.desc}</p>
+                <p className="mt-1 text-xs leading-relaxed text-muted-foreground">{t(timelineLocale, `about.journey.${year}.desc`)}</p>
               </li>
             ))}
           </ol>
