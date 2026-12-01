@@ -14,7 +14,7 @@ const TAGS = [
   },
   {
     icon: ShieldCheck,
-    label: "FDA & LFGB Food Safe Certified",
+    label: "Food-contact Test Reports",
     href: "/about",
   },
   {

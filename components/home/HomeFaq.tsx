@@ -9,7 +9,7 @@ interface HomeFaqProps {
 const FAQS = [
   {
     q: "What ceramic products do you supply for wholesale buyers?",
-    a: "We manufacture four core lines: wholesale ceramic dinnerware (plates, bowls and sets), oven-safe bakeware, table decor drinkware (mugs, vases and jars) and full OEM custom ceramics, all FDA & LFGB certified for global Horeca and retail buyers.",
+    a: "We manufacture ceramic dinnerware, oven-safe bakeware, table decor drinkware and OEM custom ceramics. Third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date are available on request.",
   },
   {
     q: "What is your minimum order quantity (MOQ)?",

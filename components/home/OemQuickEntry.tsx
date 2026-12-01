@@ -67,7 +67,7 @@ export default function OemQuickEntry({ locale }: OemQuickEntryProps) {
             <p className="text-base text-[#5a5750] leading-relaxed mb-8 max-w-xl">
               From custom logo printing and bespoke custom glaze color to new mold development and proven
               OEM project case studies, we turn your brand concept into shelf-ready ceramics. Low MOQ,
-              in-house tooling and FDA/LFGB certified production for global private-label programs.
+              custom production, and third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request.
             </p>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-8">

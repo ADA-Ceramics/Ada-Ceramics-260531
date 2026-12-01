@@ -57,7 +57,7 @@ export function Footer() {
               <span className="text-xl font-bold">ADA CERAMICS</span>
             </div>
             <p className="text-white/70 text-sm leading-relaxed">
-              Professional ceramic tableware manufacturer with 30+ years OEM/ODM experience.
+              Ceramic tableware manufacturer with production roots in a family workshop founded in 1990; ADA Ceramics was registered in 2022.
             </p>
             <div className="flex gap-4">
               {socialLinks.map((social) => (

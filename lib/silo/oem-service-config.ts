@@ -61,7 +61,7 @@ export const OEM_WORKFLOW: OemWorkflowStep[] = [
   {
     title: "Mass Production",
     description:
-      "Approved samples move to scaled production under strict QC, FDA/LFGB certification and batch inspection across every run.",
+      "Approved samples move to production with batch inspection records for every order. Third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date are available on request.",
     linkSlug: "custom-logo-printing",
   },
   {

@@ -86,7 +86,7 @@ export const OEM_PROJECT_CASES: OemProjectCase[] = [
     details: {
       moq: "2,000 pcs / design",
       leadTime: "45 days after sample approval",
-      scope: ["Brand colour matching", "Commercial-grade glaze", "Chip-resistant body", "Batch QC & LFGB testing"],
+      scope: ["Brand colour matching", "Commercial-grade glaze", "Chip-resistant body", "Batch inspection records", "Third-party food-contact test reports (FDA / LFGB) available on request"],
     },
   },
   {

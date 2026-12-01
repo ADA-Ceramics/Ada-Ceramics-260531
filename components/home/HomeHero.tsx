@@ -39,7 +39,7 @@ export default function HomeHero({ locale }: HomeHeroProps) {
         </p>
 
         <p className="text-base sm:text-lg text-[#5a5750] leading-relaxed mb-3 max-w-2xl mx-auto">
-          Professional ceramic manufacturer offering FDA/LFGB certified dinnerware, custom OEM/ODM solutions, and worldwide shipping.
+          Ceramic tableware manufacturer offering OEM/ODM customization. Third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date are available on request.
         </p>
 
         <p className="text-sm sm:text-base text-[#6b6862] leading-relaxed mb-9 max-w-2xl mx-auto">
@@ -65,7 +65,7 @@ export default function HomeHero({ locale }: HomeHeroProps) {
         <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-3">
           <span className="inline-flex items-center gap-2 text-sm text-[#6b6862]">
             <ShieldCheck className="w-4 h-4 text-[#8b7355]" aria-hidden="true" />
-            FDA &amp; LFGB Certified
+            Food-contact reports
           </span>
           <span className="inline-flex items-center gap-2 text-sm text-[#6b6862]">
             <Globe className="w-4 h-4 text-[#8b7355]" aria-hidden="true" />

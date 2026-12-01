@@ -17,7 +17,7 @@
 | **高转化定制词（Commercial）** | 直接对应下单意图的定制服务词 | `OEM/ODM ceramics`、`custom logo printing`、`private label ceramics`、`new mold development` | 首页、OEM Silo、各级 |
 | **长尾词（Long-tail）** | 具体品类 + 规格/用途组合 | `oven-safe ceramic baking dish bulk`、`cappuccino cups saucers supplier`、`soufflé ramekins wholesale` | L2、L3 |
 | **场景词（Scenario）** | 采购方身份 / 使用场景 | `restaurant hotel tableware supplier`、`Horeca ceramic tableware`、`café branded mugs`、`bakery supply bakeware` | 首页、L1、L2、采购标签 |
-| **信任词（Trust）** | 合规与交易保障，提升转化 | `FDA LFGB certified`、`low MOQ`、`lead-free glaze`、`factory direct` | 全层级 |
+| **信任词（Trust）** | 合规与交易保障，提升转化 | `third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request`、`low MOQ`、`lead-free glaze`、`factory direct` | 全层级 |
 
 ### 埋入位置（字段 → 渲染出口）
 
@@ -41,8 +41,8 @@
 | 位置 | 关键词布局 |
 | --- | --- |
 | **Title** | Wholesale Custom Ceramic Tableware Manufacturer \| Dinnerware, Bakeware, Decor Drinkware & OEM/ODM \| ADA Ceramics |
-| **Description** | factory-direct wholesale custom ceramic tableware manufacturer、OEM/ODM supplier、bulk ceramic dinnerware、oven-safe bakeware、table decor drinkware、custom logo printing、private-label、FDA & LFGB、low MOQ |
-| **Keywords** | wholesale ceramic tableware manufacturer / custom ceramic tableware supplier / bulk ceramic dinnerware / wholesale ceramic bakeware manufacturer / custom ceramic mugs wholesale / OEM ceramics manufacturer / ODM ceramics factory / private label ceramics / custom logo ceramics / FDA LFGB ceramic factory / restaurant hotel tableware supplier / Horeca ceramic tableware / ceramic tableware factory China |
+| **Description** | factory-direct wholesale custom ceramic tableware manufacturer、OEM/ODM supplier、bulk ceramic dinnerware、oven-safe bakeware、table decor drinkware、custom logo printing、private-label、third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request、low MOQ |
+| **Keywords** | wholesale ceramic tableware manufacturer / custom ceramic tableware supplier / bulk ceramic dinnerware / wholesale ceramic bakeware manufacturer / custom ceramic mugs wholesale / OEM ceramics manufacturer / ODM ceramics factory / private label ceramics / custom logo ceramics / food-contact test reports ceramic factory / restaurant hotel tableware supplier / Horeca ceramic tableware / ceramic tableware factory China |
 | **OpenGraph** | 同步覆盖四大 Silo + OEM/ODM + 信任词 |
 | **策略** | 四大词根权重均分，Head + Commercial + Scenario + Trust 全层交叉 |
 
@@ -56,7 +56,7 @@
 | --- | --- |
 | **H1** | Wholesale Ceramic Dinnerware Manufacturer for Restaurants, Hotels & Catering |
 | **metaTitle** | Wholesale Ceramic Dinnerware Supplier \| Bulk Plates, Bowls & Sets \| OEM |
-| **metaKeywords** | wholesale ceramic dinnerware / bulk dinner plates / ceramic dinnerware supplier / restaurant dinnerware wholesale / hotel tableware supplier / porcelain dinnerware manufacturer / **wholesale ceramic serveware** / **serving platters supplier** / custom porcelain dinnerware / **OEM/ODM custom dinnerware** / **custom logo private label dinnerware** / chip-resistant restaurant plates / commercial grade stoneware dinnerware / catering dinnerware bulk / FDA LFGB certified dinnerware |
+| **metaKeywords** | wholesale ceramic dinnerware / bulk dinner plates / ceramic dinnerware supplier / restaurant dinnerware wholesale / hotel tableware supplier / porcelain dinnerware manufacturer / **wholesale ceramic serveware** / **serving platters supplier** / custom porcelain dinnerware / **OEM/ODM custom dinnerware** / **custom logo private label dinnerware** / chip-resistant restaurant plates / commercial grade stoneware dinnerware / catering dinnerware bulk / third-party food-contact test reports (FDA / LFGB) |
 | **keyword（alt 词根）** | dinnerware |
 
 ### 3.2 Bakeware（`/[locale]/bakeware`）
@@ -65,7 +65,7 @@
 | --- | --- |
 | **H1** | Wholesale Ceramic Bakeware Manufacturer \| Oven-Safe Baking Dishes for Bulk Buyers |
 | **metaTitle** | Wholesale Ceramic Bakeware Manufacturer \| Oven-Safe Baking Dishes & Ramekins |
-| **metaKeywords** | wholesale ceramic bakeware / ceramic bakeware manufacturer / bulk baking dish supplier / stoneware bakeware wholesale / **OEM/ODM custom bakeware** / **custom logo private label bakeware** / factory direct ceramic kitchenware / oven-safe ceramic baking dish bulk / thermal shock resistant bakeware / wholesale ramekins casseroles / lead-free glaze bakeware / FDA LFGB bakeware supplier |
+| **metaKeywords** | wholesale ceramic bakeware / ceramic bakeware manufacturer / bulk baking dish supplier / stoneware bakeware wholesale / **OEM/ODM custom bakeware** / **custom logo private label bakeware** / factory direct ceramic kitchenware / oven-safe ceramic baking dish bulk / thermal shock resistant bakeware / wholesale ramekins casseroles / lead-free glaze bakeware / food-contact test reports bakeware supplier |
 | **keyword（alt 词根）** | bakeware |
 
 ### 3.3 Table Decor & Drinkware（`/[locale]/table-decor-drinkware`）
@@ -83,7 +83,7 @@
 | --- | --- |
 | **H1** | OEM/ODM Custom Ceramics Manufacturer \| Private-Label Tableware Service |
 | **metaTitle** | OEM Custom Ceramics Manufacturer \| Private-Label Tableware ODM Factory |
-| **metaKeywords** | ceramic OEM manufacturer / ODM ceramics factory / custom ceramic manufacturer China / private label ceramics / custom logo printing ceramics / custom glaze color development / new mold development ceramics / private label packaging ceramics / contract ceramic manufacturing / ceramic tableware OEM low MOQ / ceramic ODM lead time / FDA LFGB ceramic factory / branded tableware manufacturer |
+| **metaKeywords** | ceramic OEM manufacturer / ODM ceramics factory / custom ceramic manufacturer China / private label ceramics / custom logo printing ceramics / custom glaze color development / new mold development ceramics / private label packaging ceramics / contract ceramic manufacturing / ceramic tableware OEM low MOQ / ceramic ODM lead time / food-contact test reports ceramic factory / branded tableware manufacturer |
 | **keyword（alt 词根）** | custom OEM ceramics |
 
 ---
@@ -105,9 +105,9 @@
 
 | 子分类 | 路径 | metaKeywords 核心词 |
 | --- | --- | --- |
-| Ramekin Bowls | `/bakeware/ramekin-bowls` | wholesale ramekins / bulk ceramic ramekins / ceramic ramekin bowls supplier / oven-safe ramekins / soufflé ramekins wholesale / crème brûlée dishes bulk / dipping sauce pots / OEM custom branded ramekins / FDA LFGB ramekins |
+| Ramekin Bowls | `/bakeware/ramekin-bowls` | wholesale ramekins / bulk ceramic ramekins / ceramic ramekin bowls supplier / oven-safe ramekins / soufflé ramekins wholesale / crème brûlée dishes bulk / dipping sauce pots / OEM custom branded ramekins / food-contact test reports ramekins |
 | Baking Dishes & Casseroles | `/bakeware/baking-dishes-casseroles` | wholesale baking dishes / bulk ceramic casseroles / ceramic casserole dish manufacturer / oven-to-table bakeware / lasagne gratin dishes / lidded casserole / thermal shock resistant baking dish / OEM custom casseroles |
-| Loaf, Pie & Pizza Pans | `/bakeware/loaf-pie-pizza-pans` | wholesale loaf pans / bulk ceramic pizza pans / ceramic pie dish supplier / loaf bread pan manufacturer / quiche dish wholesale / bakery supply bakeware / OEM custom baking pans / FDA LFGB pizza pans |
+| Loaf, Pie & Pizza Pans | `/bakeware/loaf-pie-pizza-pans` | wholesale loaf pans / bulk ceramic pizza pans / ceramic pie dish supplier / loaf bread pan manufacturer / quiche dish wholesale / bakery supply bakeware / OEM custom baking pans / food-contact test reports pizza pans |
 
 ### Table Decor & Drinkware 下属 L2
 
@@ -138,8 +138,8 @@
 | 字段 | 模板 |
 | --- | --- |
 | **Title** | `{产品名} | Wholesale {L2 label} | ADA Ceramics` |
-| **Description** | 优先用产品库描述，缺省回退到含 FDA/LFGB + low MOQ + OEM/ODM + 场景词的模板（Drinkware 用 café/hospitality/retail + 食品安全；Dinnerware/Bakeware 用 oven-safe + restaurant/hotel/bakery） |
-| **Keywords** | `wholesale {name}, bulk {kw}, {kw} supplier, custom {kw}, OEM ODM {kw}, private label {kw}, wholesale {parentLabel} manufacturer, FDA LFGB {kw}, low MOQ {kw}`（Drinkware 额外加 `custom logo {kw}`） |
+| **Description** | 优先用产品库描述，缺省回退到含 food-contact test reports (FDA / LFGB) + low MOQ + OEM/ODM + 场景词的模板（Drinkware 用 café/hospitality/retail + 食品安全；Dinnerware/Bakeware 用 oven-safe + restaurant/hotel/bakery） |
+| **Keywords** | `wholesale {name}, bulk {kw}, {kw} supplier, custom {kw}, OEM ODM {kw}, private label {kw}, wholesale {parentLabel} manufacturer, food-contact test reports {kw}, low MOQ {kw}`（Drinkware 额外加 `custom logo {kw}`） |
 | **Canonical** | `https://www.adaceramics.com/{locale}/{silo}/{l2}/{l3}` |
 
 > 说明：OEM Custom Ceramics Silo 为服务型，仅有 L1 + L2 服务页，无 L3 产品详情路由。

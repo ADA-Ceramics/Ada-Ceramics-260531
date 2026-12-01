@@ -26,20 +26,20 @@ interface AboutClientProps {
 }
 
 /** 品牌发展历程 */
-const MILESTONES = ["1990", "2008", "2012", "2015", "2022", "2024"]
+const MILESTONES = ["1990", "2022"]
 
 
 /** 企业核心实力 */
 const STRENGTHS = [
-  { icon: Building2, label: "5,000 sqm", desc: "Modern manufacturing base in Chaozhou, China's ceramic capital." },
-  { icon: Users, label: "100 Employees", desc: "Skilled craftspeople, QC inspectors and trade specialists." },
-  { icon: Globe, label: "50+ Countries", desc: "Reliable export experience across Europe, North America and beyond." },
-  { icon: ShieldCheck, label: "FDA & LFGB", desc: "Food-safe compliance verified for international procurement." },
+  { icon: Building2, label: "5,000 m2", desc: "Production base in Chaozhou, Guangdong, China." },
+  { icon: Users, label: "50-100 person team", desc: "Production, quality inspection and export coordination." },
+  { icon: Globe, label: "3 production lines", desc: "Ceramic production operations in Chaozhou." },
+  { icon: ShieldCheck, label: "500 pcs stock MOQ", desc: "Custom OEM projects typically start at 1,000-3,000 pieces." },
 ]
 
 /** 经营理念 */
 const PHILOSOPHY = [
-  { icon: Award, title: "Quality First", desc: "Every order is held to consistent, audited standards from material to packaging." },
+  { icon: Award, title: "Quality First", desc: "Batch inspection records are kept for every order." },
   { icon: Handshake, title: "Partnership Mindset", desc: "We act as a long-term supply partner, not a one-off vendor, for growing brands." },
   { icon: Globe, title: "Global Reliability", desc: "Transparent communication and dependable lead times keep your supply chain stable." },
 ]
@@ -74,16 +74,16 @@ const INTERNAL_LINKS = [
 
 const FAQS: SiloFaqItem[] = [
   {
-    q: "Is ADA Ceramics a manufacturer or a trading company?",
-    a: "ADA Ceramics is a manufacturer-backed brand with our own 5,000 sqm production base in Chaozhou, China, a 100-person team and 3 production lines. The company was registered in 2022. This lets us control quality, pricing and lead times directly for our B2B partners.",
+    q: "What is the registered company behind ADA Ceramics?",
+    a: "ADA Ceramics is the brand of Chaozhou Ada Ceramics Co., Ltd. (registration number 91445103MAC46QQ284), registered on 2022-11-10. Its production base in Chaozhou, Guangdong, China spans 5,000 m2, with 3 production lines and a 50-100 person team.",
   },
   {
-    q: "How many years of experience does ADA Ceramics have?",
-    a: "Our manufacturing heritage spans 30+ years, beginning as a family workshop in 1990 and growing into an independent export brand serving clients in over 50 countries.",
+    q: "What are ADA Ceramics' production roots?",
+    a: "ADA Ceramics' production roots trace to a family ceramic workshop founded in 1990. Chaozhou Ada Ceramics Co., Ltd. was registered on 2022-11-10.",
   },
   {
-    q: "What makes ADA Ceramics a reliable supply partner?",
-    a: "We combine FDA and LFGB food-safe compliance, audited quality control, a dedicated foreign-trade team and consistent on-time delivery, supporting long-term wholesale and OEM partnerships.",
+    q: "What food-contact documentation can you provide?",
+    a: "We can provide third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request. Batch inspection records are kept for every order.",
   },
   {
     q: "Can ADA Ceramics support brand and enterprise cooperation?",
@@ -122,8 +122,8 @@ export function AboutClient({ locale }: AboutClientProps) {
                 About ADA Ceramics | Professional Ceramic Tableware Manufacturer &amp; Supplier
               </h1>
               <p className="mt-6 text-lg text-muted-foreground leading-relaxed text-pretty">
-                A trusted, manufacturer-backed ceramic brand with 30+ years of heritage — partnering
-                with global businesses through reliable supply, certified quality and dedicated service.
+                The production roots of ADA Ceramics trace to a family ceramic workshop founded in 1990.
+                Chaozhou Ada Ceramics Co., Ltd. was registered on 2022-11-10.
               </p>
               <div className="mt-8 flex flex-wrap gap-4">
                 <Link

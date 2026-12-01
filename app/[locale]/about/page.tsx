@@ -4,7 +4,7 @@ import type { Metadata } from "next"
 export const metadata: Metadata = {
   title: "About ADA Ceramics | Professional Ceramic Tableware Manufacturer & Supplier",
   description:
-    "ADA Ceramics is the overseas B2B brand of Chaozhou Ada Ceramics Co., Ltd., registered in 2022, with production roots in a family workshop founded in 1990. Ceramic dinnerware, bakeware and drinkware for hotel, restaurant and private-label buyers.",
+    "ADA Ceramics is the brand of Chaozhou Ada Ceramics Co., Ltd. (registration number 91445103MAC46QQ284), registered on 2022-11-10. Production roots trace to a family ceramic workshop founded in 1990. Based in Chaozhou, Guangdong, China.",
 }
 
 export default async function AboutPage({
