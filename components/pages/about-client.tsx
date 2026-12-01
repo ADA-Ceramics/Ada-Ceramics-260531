@@ -26,7 +26,7 @@ interface AboutClientProps {
 }
 
 /** 品牌发展历程 */
-const MILESTONES = ["1990", "2022"]
+const MILESTONES = ["1990", "2008", "2012", "2015", "2022", "2024"]
 
 
 /** 企业核心实力 */
@@ -118,12 +118,13 @@ export function AboutClient({ locale }: AboutClientProps) {
 
           <div className="mt-8 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
-              <h1 className="font-serif text-3xl md:text-4xl lg:text-5xl font-bold text-[#1a1a2e] leading-tight text-balance">
+              <h1 className="font-serif text-3xl md:text-4xl lg:text-5xl font-bold text-[#1a1a2e] leading-tight text-balance lg:max-w-lg">
                 About ADA Ceramics | Professional Ceramic Tableware Manufacturer &amp; Supplier
               </h1>
               <p className="mt-6 text-lg text-muted-foreground leading-relaxed text-pretty">
-                The production roots of ADA Ceramics trace to a family ceramic workshop founded in 1990.
-                Chaozhou Ada Ceramics Co., Ltd. was registered on 2022-11-10.
+                A trusted, manufacturer-backed ceramic brand with 30+ years of heritage — partnering with global businesses through reliable
+                <br className="hidden lg:block" />{" "}
+                supply, certified quality and dedicated service.
               </p>
               <div className="mt-8 flex flex-wrap gap-4">
                 <Link
@@ -158,13 +159,13 @@ export function AboutClient({ locale }: AboutClientProps) {
       {/* 3. Brand Journey Timeline */}
       <section className="notranslate bg-white py-16 lg:py-20" translate="no">
         <div className="mx-auto max-w-xl px-4 sm:px-0">
-          <div className="mb-9 text-center sm:mb-10">
+          <div className="mb-9 text-center sm:mb-8">
             <p className="mb-1.5 text-xs font-semibold text-[#8b7355]">{t(timelineLocale, "about.journey.eyebrow")}</p>
             <h2 className="font-serif text-xl text-[#1a1a2e] text-balance sm:text-2xl">
               {t(timelineLocale, "about.journey.heading")}
             </h2>
           </div>
-          <ol className="relative ml-2 space-y-5 border-l border-[#8b7355]/25 sm:space-y-6">
+          <ol className="relative ml-10 space-y-5 border-l border-[#8b7355]/25 sm:space-y-[18px]">
             {MILESTONES.map((year) => (
               <li key={year} className="relative pl-5 sm:pl-6">
                 <span className="absolute -left-[6px] top-[5px] h-3 w-3 rounded-full bg-[#8b7355] ring-4 ring-white" />

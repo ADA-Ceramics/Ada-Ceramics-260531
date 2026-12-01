@@ -105,7 +105,7 @@ export const translations: Record<'en', Record<string, string>> & Partial<Record
     'about.journey.2022.title': 'ADA Ceramics Officially Registered',
     'about.journey.2022.desc': 'Launched our independent brand ADA Ceramics. We formally accept foreign trade orders and provide dedicated ceramic supply chain services for global B2B clients.',
     'about.journey.2024.title': 'Reliable Custom Ceramic Partner',
-    'about.journey.2024.desc': 'We offer OEM/ODM customization, batch inspection records and order documentation to B2B buyers.' ,
+    'about.journey.2024.desc': 'We cooperate with audited local kiln partners, offering OEM & ODM customization, quality inspection, documentation and full order follow-up for buyers across the world.' ,
     'about.hero.description': 'We are a leading ceramic manufacturer based in Chaozhou, China, dedicated to producing premium food-grade ceramics for global brands.',
     'about.story.subtitle': 'Our Story',
     'about.story.title': 'Ceramic Craftsmanship Rooted in 1990',
