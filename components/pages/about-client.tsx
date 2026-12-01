@@ -16,7 +16,8 @@ import { SiloBreadcrumb } from "@/components/silo/SiloBreadcrumb"
 import { SiloFaq } from "@/components/silo/SiloFaq"
 import { SiloCrossLinks } from "@/components/silo/SiloCrossLinks"
 import type { SiloFaqItem } from "@/lib/silo/config"
-import { locales, t } from "@/lib/i18n"
+import { locales } from "@/lib/i18n/config"
+import { t } from "@/lib/i18n/translations"
 
 const SITE_URL = "https://www.adaceramics.com"
 
