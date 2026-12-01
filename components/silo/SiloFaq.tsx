@@ -1,9 +1,3 @@
-import {
-  Accordion,
-  AccordionItem,
-  AccordionTrigger,
-  AccordionContent,
-} from "@/components/ui/accordion"
 import type { SiloFaqItem } from "@/lib/silo/config"
 
 interface SiloFaqProps {
@@ -21,18 +15,14 @@ export function SiloFaq({ faqs }: SiloFaqProps) {
         <h2 className="font-serif text-2xl sm:text-3xl text-[#1a1a2e] mb-8 text-balance">
           Frequently Asked Questions
         </h2>
-        <Accordion type="single" collapsible className="w-full">
-          {faqs.map((faq, i) => (
-            <AccordionItem key={i} value={`faq-${i}`}>
-              <AccordionTrigger className="text-left font-medium text-[#1a1a2e]">
-                {faq.q}
-              </AccordionTrigger>
-              <AccordionContent className="text-muted-foreground leading-relaxed">
-                {faq.a}
-              </AccordionContent>
-            </AccordionItem>
+        <div className="divide-y divide-[#e7e2d8]">
+          {faqs.map((faq) => (
+            <article key={faq.q} className="py-5 first:pt-0 last:pb-0">
+              <h3 className="font-medium text-[#1a1a2e]">{faq.q}</h3>
+              <p className="mt-2 text-muted-foreground leading-relaxed">{faq.a}</p>
+            </article>
           ))}
-        </Accordion>
+        </div>
       </div>
     </section>
   )

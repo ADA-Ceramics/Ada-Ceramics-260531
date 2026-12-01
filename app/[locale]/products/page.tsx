@@ -5,7 +5,6 @@ import { ChevronRight, Package, Layers, Gift, Settings, Zap, Clock, Award, Truck
 import { Header } from "@/components/layout/header"
 import { Footer } from "@/components/layout/footer"
 import { QuoteForm } from "@/components/shared/quote-form"
-import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
 
 // ============================================================
 // SEO Metadata
@@ -307,18 +306,14 @@ export default async function ProductsPage({ params }: PageProps) {
               Frequently Asked Questions
             </h2>
           </div>
-          <Accordion type="single" collapsible className="w-full">
-            {faqItems.map((item, index) => (
-              <AccordionItem key={index} value={`item-${index}`} className="border-b border-[#e5e7eb]">
-                <AccordionTrigger className="text-left text-[#1a1a1a] font-medium py-5 hover:no-underline">
-                  {item.question}
-                </AccordionTrigger>
-                <AccordionContent className="text-[#6b7280] pb-5">
-                  {item.answer}
-                </AccordionContent>
-              </AccordionItem>
+          <div className="divide-y divide-[#e5e7eb]">
+            {faqItems.map((item) => (
+              <article key={item.question} className="py-5 first:pt-0 last:pb-0">
+                <h3 className="font-medium text-[#1a1a1a]">{item.question}</h3>
+                <p className="mt-2 text-[#6b7280]">{item.answer}</p>
+              </article>
             ))}
-          </Accordion>
+          </div>
         </div>
       </section>
 
