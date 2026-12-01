@@ -23,8 +23,8 @@ interface FactoryClientProps {
 
 /** 3. 工厂核心数据 */
 const FACTORY_STATS = [
-  { icon: Building2, value: "5,000 m2", label: "Production Base" },
-  { icon: Users, value: "100", label: "Production Team" },
+  { icon: Building2, value: "5,000 sqm", label: "Production Base" },
+  { icon: Users, value: "100", label: "Employees" },
   { icon: Cog, value: "3", label: "Production Lines" },
   { icon: PackageCheck, value: "500 pcs", label: "MOQ per Design" },
 ]
@@ -118,7 +118,7 @@ const FAQS: SiloFaqItem[] = [
   },
   {
     q: "Where is the ADA Ceramics factory located?",
-    a: "Our 5,000 m2 production base is in Chaozhou, Guangdong, China. We welcome scheduled visits and live video walkthroughs with the date visible on camera.",
+    a: "Our 5,000 sqm production base is in Chaozhou, Guangdong, China. We welcome scheduled visits and live video walkthroughs with the date visible on camera.",
   },
   {
     q: "Can I arrange a factory visit or audit?",
@@ -164,7 +164,7 @@ export function FactoryClient({ locale }: FactoryClientProps) {
                 ADA Ceramics Factory | Ceramic Tableware Production in Chaozhou, China
               </h1>
               <p className="mt-6 text-lg text-muted-foreground leading-relaxed text-pretty">
-                A 5,000 m2 production base in Chaozhou with 3 production lines and a 100-person team,
+                A 5,000 sqm production base in Chaozhou with 3 production lines and a 100-person team,
                 supplying hotel, restaurant and private-label buyers with documented QC and OEM/ODM programs.
               </p>
               <div className="mt-8 flex flex-wrap gap-4">

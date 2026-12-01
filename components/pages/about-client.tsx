@@ -29,14 +29,14 @@ const MILESTONES = [
   { year: "2008", title: "Automated Production", desc: "Introduced our first automated production lines, scaling capacity for international wholesale partners." },
   { year: "2012", title: "Global Certifications", desc: "Secured EU LFGB and US FDA certifications, opening access to regulated overseas markets." },
   { year: "2015", title: "OEM/ODM Division", desc: "Built a dedicated foreign-trade team to deliver tailored OEM/ODM programs for global brands." },
-  { year: "2022", title: "ADA Ceramics Launched", desc: "Spun off as an independent brand focused on overseas B2B partnerships and supply reliability." },
+  { year: "2022", title: "Company Registered", desc: "ADA Ceramics was registered in 2022, building on a family ceramic workshop heritage dating back to 1990." },
   { year: "2024", title: "30+ Years Strong", desc: "Trusted by clients in 50+ countries, recognised for consistent quality and dependable delivery." },
 ]
 
 /** 企业核心实力 */
 const STRENGTHS = [
-  { icon: Building2, label: "46,000 ㎡", desc: "Modern manufacturing base in Chaozhou, China's ceramic capital." },
-  { icon: Users, label: "340+ Team", desc: "Skilled craftspeople, QC inspectors and trade specialists." },
+  { icon: Building2, label: "5,000 sqm", desc: "Modern manufacturing base in Chaozhou, China's ceramic capital." },
+  { icon: Users, label: "100 Employees", desc: "Skilled craftspeople, QC inspectors and trade specialists." },
   { icon: Globe, label: "50+ Countries", desc: "Reliable export experience across Europe, North America and beyond." },
   { icon: ShieldCheck, label: "FDA & LFGB", desc: "Food-safe compliance verified for international procurement." },
 ]
@@ -79,7 +79,7 @@ const INTERNAL_LINKS = [
 const FAQS: SiloFaqItem[] = [
   {
     q: "Is ADA Ceramics a manufacturer or a trading company?",
-    a: "ADA Ceramics is a manufacturer-backed brand with our own 46,000 ㎡ production base in Chaozhou, China. This lets us control quality, pricing and lead times directly for our B2B partners.",
+    a: "ADA Ceramics is a manufacturer-backed brand with our own 5,000 sqm production base in Chaozhou, China, a 100-person team and 3 production lines. The company was registered in 2022. This lets us control quality, pricing and lead times directly for our B2B partners.",
   },
   {
     q: "How many years of experience does ADA Ceramics have?",
@@ -164,7 +164,7 @@ export function AboutClient({ locale }: AboutClientProps) {
           <div className="text-center mb-14">
             <p className="text-[#8b7355] font-semibold mb-2">Our Journey</p>
             <h2 className="font-serif text-2xl sm:text-3xl text-[#1a1a2e] text-balance">
-              30+ Years of Brand Development
+              30+ Years of Ceramic Heritage
             </h2>
           </div>
           <ol className="relative border-l-2 border-[#8b7355]/20 ml-3 space-y-10">
