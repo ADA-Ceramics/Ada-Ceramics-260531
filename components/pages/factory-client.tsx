@@ -24,7 +24,7 @@ interface FactoryClientProps {
 /** 3. 工厂核心数据 */
 const FACTORY_STATS = [
   { icon: Building2, value: "5,000 m2", label: "Production Base" },
-  { icon: Users, value: "50-100", label: "Team Members" },
+  { icon: Users, value: "100", label: "Employees" },
   { icon: Cog, value: "3", label: "Production Lines" },
   { icon: PackageCheck, value: "500 pcs", label: "Stock MOQ" },
 ]
@@ -103,7 +103,7 @@ const FAQS: SiloFaqItem[] = [
   },
   {
     q: "Where is the ADA Ceramics factory located?",
-    a: "Our 5,000 m2 production base is in Chaozhou, Guangdong, China, with 3 production lines and a 50-100 person team.",
+    a: "Our 5,000 m2 production base is in Chaozhou, Guangdong, China, with 3 production lines and a team of 100 employees.",
   },
   {
     q: "Can I arrange a factory visit?",
@@ -150,7 +150,7 @@ export function FactoryClient({ locale }: FactoryClientProps) {
               </h1>
               <p className="mt-6 text-lg text-muted-foreground leading-relaxed text-pretty">
                 A 5,000 m2 production base in Chaozhou, Guangdong, China, with 3 production lines
-                and a 50-100 person team. Stock MOQ starts at 500 pieces; custom OEM projects start at 1,000-3,000 pieces.
+                and a team of 100 employees. Stock MOQ starts at 500 pieces; custom OEM projects start at 1,000-3,000 pieces.
               </p>
               <div className="mt-8 flex flex-wrap gap-4">
                 <Link

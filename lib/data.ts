@@ -15,7 +15,7 @@ export const companyInfo = {
   businessHours: "Monday - Saturday, 9:00 AM - 6:00 PM (GMT+8)",
   factory: {
     area: "5,000 m2",
-    team: "50-100 person team",
+    team: "100 Employees",
     productionLines: "3",
     stockMoq: "500 pieces",
     customMoq: "1,000-3,000 pieces",

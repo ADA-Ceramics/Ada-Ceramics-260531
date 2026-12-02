@@ -18,7 +18,7 @@ export default function HomeJsonLd({ locale }: HomeJsonLdProps) {
       url: `${SITE_URL}/logo.png`,
     },
     description:
-      "ADA Ceramics is the brand of Chaozhou Ada Ceramics Co., Ltd., registered on 2022-11-10. Production roots trace to a family ceramic workshop founded in 1990. Based in Chaozhou, Guangdong, China, with a 5,000 m2 production base, 3 production lines and a 50-100 person team. Third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request.",
+      "ADA Ceramics is the brand of Chaozhou Ada Ceramics Co., Ltd., registered on 2022-11-10. Production roots trace to a family ceramic workshop founded in 1990. Based in Chaozhou, Guangdong, China, with a 5,000 m2 production base, 3 production lines and a team of 100 employees. Third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request.",
     foundingLocation: {
       "@type": "Place",
       address: {

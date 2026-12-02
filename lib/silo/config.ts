@@ -363,7 +363,7 @@ const oemCustomCeramics: SiloConfig = {
     "ceramic OEM manufacturer, ODM ceramics factory, custom ceramic manufacturer China, private label ceramics, custom logo printing ceramics, custom glaze color development, new mold development ceramics, private label packaging ceramics, contract ceramic manufacturing, ceramic tableware OEM low MOQ, ceramic ODM lead time, food-contact test reports, branded tableware manufacturer",
   bannerImage: "/custom-ceramic-tableware-logo-branding-services.webp",
   intro:
-    "ADA Ceramics is the brand of Chaozhou Ada Ceramics Co., Ltd., registered on 2022-11-10. Production roots trace to a family ceramic workshop founded in 1990. Its Chaozhou, Guangdong, China production base spans 5,000 m2, with 3 production lines and a 50-100 person team. We provide OEM/ODM customization and third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request.",
+    "ADA Ceramics is the brand of Chaozhou Ada Ceramics Co., Ltd., registered on 2022-11-10. Production roots trace to a family ceramic workshop founded in 1990. Its Chaozhou, Guangdong, China production base spans 5,000 m2, with 3 production lines and a team of 100 employees. We provide OEM/ODM customization and third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request.",
   subcategories: [
     {
       name: "Custom Logo Printing",

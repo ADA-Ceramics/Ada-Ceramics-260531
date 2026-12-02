@@ -75,7 +75,7 @@ const INTERNAL_LINKS = [
 const FAQS: SiloFaqItem[] = [
   {
     q: "What is the registered company behind ADA Ceramics?",
-    a: "ADA Ceramics is the brand of Chaozhou Ada Ceramics Co., Ltd. (registration number 91445103MAC46QQ284), registered on 2022-11-10. Its production base in Chaozhou, Guangdong, China spans 5,000 m2, with 3 production lines and a 50-100 person team.",
+    a: "ADA Ceramics is the brand of Chaozhou Ada Ceramics Co., Ltd. (registration number 91445103MAC46QQ284), registered on 2022-11-10. Its production base in Chaozhou, Guangdong, China spans 5,000 m2, with 3 production lines and a team of 100 employees.",
   },
   {
     q: "What are ADA Ceramics' production roots?",
