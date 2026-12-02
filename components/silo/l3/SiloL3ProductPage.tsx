@@ -77,9 +77,8 @@ export async function SiloL3ProductPage({
 
   const description =
     detail.description?.trim() ||
-    `Factory-direct wholesale ${detail.name || l2.keyword} manufactured in Chaozhou, China. ` +
-      `Food-safe, FDA & LFGB certified ceramic built for hotels, restaurants, cafés and bakeries, ` +
-      `with full OEM/ODM customization and low MOQs for growing brands.`
+    `Wholesale ${detail.name || l2.keyword} from Chaozhou, China, with OEM/ODM customization for hotels, restaurants, cafés and bakeries. ` +
+      `Third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date are available on request.`
 
   const productSchema = {
     "@context": "https://schema.org",

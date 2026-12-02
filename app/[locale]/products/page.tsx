@@ -5,19 +5,32 @@ import { ChevronRight, Package, Layers, Gift, Settings, Zap, Clock, Award, Truck
 import { Header } from "@/components/layout/header"
 import { Footer } from "@/components/layout/footer"
 import { QuoteForm } from "@/components/shared/quote-form"
-import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
 
 // ============================================================
 // SEO Metadata
 // ============================================================
 export const metadata: Metadata = {
   title: "Wholesale Ceramic Tableware | Factory Direct Manufacturing | ADA Ceramics",
-  description: "Professional ceramic factory supplying wholesale plates, bowls, mugs and bakeware. FDA/LFGB certified, low MOQ, custom OEM/ODM available. Factory direct pricing for global wholesalers.",
-  keywords: "wholesale ceramic, bulk tableware, ceramic plates, ceramic bowls, ceramic mugs, restaurant supplies, hotel dinnerware, OEM ceramic, FDA certified",
+  description: "Ceramic tableware manufacturer based in Chaozhou, Guangdong, China. Stock MOQ starts at 500 pieces; custom OEM projects start at 1,000-3,000 pieces. Third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request.",
+  keywords: "wholesale ceramic, bulk tableware, ceramic plates, ceramic bowls, ceramic mugs, restaurant supplies, hotel dinnerware, OEM ceramic, FDA / LFGB food-contact test reports",
   openGraph: {
     title: "Wholesale Ceramic Tableware | ADA Ceramics",
     description: "Factory direct ceramic tableware for restaurants, hotels and catering businesses.",
     type: "website",
+  },
+  alternates: {
+    canonical: "https://www.adaceramics.com/en/products",
+    languages: {
+      en: "https://www.adaceramics.com/en/products",
+      es: "https://www.adaceramics.com/es/products",
+      fr: "https://www.adaceramics.com/fr/products",
+      de: "https://www.adaceramics.com/de/products",
+      pt: "https://www.adaceramics.com/pt/products",
+      it: "https://www.adaceramics.com/it/products",
+      nl: "https://www.adaceramics.com/nl/products",
+      ja: "https://www.adaceramics.com/ja/products",
+      "x-default": "https://www.adaceramics.com/en/products",
+    },
   },
 }
 
@@ -37,25 +50,25 @@ const sellingPoints = [
 const businessSolutions = [
   {
     title: "Hotel & Restaurant Bulk Supplies",
-    href: "/en/dinnerware",
+    href: "/dinnerware",
     image: "/porcelain-tableware-for-hotel-restore.webp",
     alt: "Wholesale porcelain tableware for hotels and restaurants from China - bulk white ceramic plates bowls dinnerware sets for commercial foodservice B2B supplier"
   },
   {
     title: "Amazon & Retail Packaging",
-    href: "/en/dinnerware",
+    href: "/dinnerware",
     image: "/amazon-hotsell-ceramic.webp",
     alt: "Best-selling ceramic tableware for Amazon FBA and retail stores - trending stoneware plates bowls with retail-ready gift box packaging from China factory"
   },
   {
     title: "Wedding & Event Catering",
-    href: "/en/bakeware",
+    href: "/bakeware",
     image: "/ceramic-plates-for-catering-service.webp",
     alt: "Elegant ceramic plates for wedding catering and event services - bulk porcelain dinnerware rental sets for banquets parties from China wholesale supplier"
   },
   {
     title: "Custom Corporate Gifting",
-    href: "/en/table-decor-drinkware",
+    href: "/table-decor-drinkware",
     image: "/ceramic-gift-mug.webp",
     alt: "Custom printed ceramic gift mugs for corporate branding OEM ODM - personalized promotional drinkware with company logo from China manufacturer"
   },
@@ -63,17 +76,17 @@ const businessSolutions = [
 
 // Why choose us
 const whyChooseUs = [
-  { icon: Clock, title: "30+ Years Export to EU/US", href: "/about-us" },
-  { icon: Award, title: "FDA/LFGB Certified", href: "/en/dinnerware" },
-  { icon: Package, title: "Flexible MOQ & Fast Samples", href: "/en/oem-custom-ceramics" },
-  { icon: Truck, title: "45-50Day On-Time Delivery", href: "/en/dinnerware" },
+  { icon: Clock, title: "Family Workshop Roots", href: "/about" },
+  { icon: Award, title: "Food-contact Test Reports", href: "/dinnerware" },
+  { icon: Package, title: "Flexible MOQ", href: "/oem-custom-ceramics" },
+  { icon: Truck, title: "Stock MOQ: 500 pcs", href: "/dinnerware" },
 ]
 
 // FAQ
 const faqItems = [
   {
-    question: "Do your products meet FDA (US) and LFGB (EU) food contact safety standards?",
-    answer: "Yes. All our ceramics pass FDA & LFGB lead/cadmium migration tests, with SGS/Intertek reports available.",
+    question: "What food-contact test documentation can you provide?",
+    answer: "We can provide third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request.",
   },
   {
     question: "Are your ceramics microwave & dishwasher safe?",
@@ -81,15 +94,15 @@ const faqItems = [
   },
   {
     question: "What is your sample lead time and mass production delivery time?",
-    answer: "Sample: Normally 10–15 days; Mass production: 45–55 days after sample approval.",
+    answer: "Lead times are confirmed for each order after the sample and production requirements are agreed.",
   },
   {
     question: "Can you do custom designs/logo? What's the MOQ?",
-    answer: "Yes, OEM/ODM available. MOQ: 500–1000 pcs (depends on item).",
+    answer: "Stock items start at 500 pieces. Custom OEM projects start at 1,000-3,000 pieces, depending on the project requirements.",
   },
   {
     question: "What's your packaging? Can you provide COC/DoC and test reports?",
-    answer: "Safe export packaging (brown box/color box). We can provide SGS test reports as requested.",
+    answer: "Export packaging options are confirmed for each order. Third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date are available on request.",
   },
 ]
 
@@ -307,18 +320,14 @@ export default async function ProductsPage({ params }: PageProps) {
               Frequently Asked Questions
             </h2>
           </div>
-          <Accordion type="single" collapsible className="w-full">
-            {faqItems.map((item, index) => (
-              <AccordionItem key={index} value={`item-${index}`} className="border-b border-[#e5e7eb]">
-                <AccordionTrigger className="text-left text-[#1a1a1a] font-medium py-5 hover:no-underline">
-                  {item.question}
-                </AccordionTrigger>
-                <AccordionContent className="text-[#6b7280] pb-5">
-                  {item.answer}
-                </AccordionContent>
-              </AccordionItem>
+          <div className="divide-y divide-[#e5e7eb]">
+            {faqItems.map((item) => (
+              <article key={item.question} className="py-5 first:pt-0 last:pb-0">
+                <h3 className="font-medium text-[#1a1a1a]">{item.question}</h3>
+                <p className="mt-2 text-[#6b7280]">{item.answer}</p>
+              </article>
             ))}
-          </Accordion>
+          </div>
         </div>
       </section>
 

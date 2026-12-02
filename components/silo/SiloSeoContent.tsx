@@ -27,7 +27,7 @@ export function SiloSeoContent({ seo }: SiloSeoContentProps) {
           </div>
           <div>
             <h3 className="font-serif text-lg text-[#1a1a2e] mb-2">
-              Certification & Logistics
+              Food-contact Testing & Logistics
             </h3>
             <p className="text-pretty">{seo.qualityLogistics}</p>
           </div>

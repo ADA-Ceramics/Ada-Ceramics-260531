@@ -247,7 +247,7 @@ export function OemCaseStudiesPage({ locale }: { locale: string }) {
           <div className="mt-6 flex flex-wrap justify-center gap-4 text-sm text-white/80">
             <span className="inline-flex items-center gap-1.5"><CheckCircle2 className="w-4 h-4 text-[#c9a87c]" aria-hidden="true" /> Low MOQ</span>
             <span className="inline-flex items-center gap-1.5"><CheckCircle2 className="w-4 h-4 text-[#c9a87c]" aria-hidden="true" /> Free Sampling</span>
-            <span className="inline-flex items-center gap-1.5"><CheckCircle2 className="w-4 h-4 text-[#c9a87c]" aria-hidden="true" /> FDA / LFGB Certified</span>
+            <span className="inline-flex items-center gap-1.5"><CheckCircle2 className="w-4 h-4 text-[#c9a87c]" aria-hidden="true" /> Food-contact test reports</span>
             <span className="inline-flex items-center gap-1.5"><CheckCircle2 className="w-4 h-4 text-[#c9a87c]" aria-hidden="true" /> Global Delivery</span>
           </div>
           <Link

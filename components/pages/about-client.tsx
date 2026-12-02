@@ -16,6 +16,8 @@ import { SiloBreadcrumb } from "@/components/silo/SiloBreadcrumb"
 import { SiloFaq } from "@/components/silo/SiloFaq"
 import { SiloCrossLinks } from "@/components/silo/SiloCrossLinks"
 import type { SiloFaqItem } from "@/lib/silo/config"
+import { locales } from "@/lib/i18n/config"
+import { t } from "@/lib/i18n/translations"
 
 const SITE_URL = "https://www.adaceramics.com"
 
@@ -23,27 +25,21 @@ interface AboutClientProps {
   locale: string
 }
 
-/** 品牌发展历程（30+ 年）*/
-const MILESTONES = [
-  { year: "1990", title: "Workshop Founded", desc: "Established in Chaozhou as a family-run ceramic workshop, laying the foundation of our craftsmanship heritage." },
-  { year: "2008", title: "Automated Production", desc: "Introduced our first automated production lines, scaling capacity for international wholesale partners." },
-  { year: "2012", title: "Global Certifications", desc: "Secured EU LFGB and US FDA certifications, opening access to regulated overseas markets." },
-  { year: "2015", title: "OEM/ODM Division", desc: "Built a dedicated foreign-trade team to deliver tailored OEM/ODM programs for global brands." },
-  { year: "2022", title: "ADA Ceramics Launched", desc: "Spun off as an independent brand focused on overseas B2B partnerships and supply reliability." },
-  { year: "2024", title: "30+ Years Strong", desc: "Trusted by clients in 50+ countries, recognised for consistent quality and dependable delivery." },
-]
+/** 品牌发展历程 */
+const MILESTONES = ["1990", "2008", "2012", "2015", "2022", "2024"]
+
 
 /** 企业核心实力 */
 const STRENGTHS = [
-  { icon: Building2, label: "46,000 ㎡", desc: "Modern manufacturing base in Chaozhou, China's ceramic capital." },
-  { icon: Users, label: "340+ Team", desc: "Skilled craftspeople, QC inspectors and trade specialists." },
+  { icon: Building2, label: "5,000 sqm", desc: "Modern manufacturing base in Chaozhou, China's ceramic capital." },
+  { icon: Users, label: "100 Employees", desc: "Skilled craftspeople, QC inspectors and trade specialists." },
   { icon: Globe, label: "50+ Countries", desc: "Reliable export experience across Europe, North America and beyond." },
   { icon: ShieldCheck, label: "FDA & LFGB", desc: "Food-safe compliance verified for international procurement." },
 ]
 
 /** 经营理念 */
 const PHILOSOPHY = [
-  { icon: Award, title: "Quality First", desc: "Every order is held to consistent, audited standards from material to packaging." },
+  { icon: Award, title: "Quality First", desc: "Batch inspection records are kept for every order." },
   { icon: Handshake, title: "Partnership Mindset", desc: "We act as a long-term supply partner, not a one-off vendor, for growing brands." },
   { icon: Globe, title: "Global Reliability", desc: "Transparent communication and dependable lead times keep your supply chain stable." },
 ]
@@ -78,16 +74,16 @@ const INTERNAL_LINKS = [
 
 const FAQS: SiloFaqItem[] = [
   {
-    q: "Is ADA Ceramics a manufacturer or a trading company?",
-    a: "ADA Ceramics is a manufacturer-backed brand with our own 46,000 ㎡ production base in Chaozhou, China. This lets us control quality, pricing and lead times directly for our B2B partners.",
+    q: "What is the registered company behind ADA Ceramics?",
+    a: "ADA Ceramics is the brand of Chaozhou Ada Ceramics Co., Ltd. (registration number 91445103MAC46QQ284), registered on 2022-11-10. Its production base in Chaozhou, Guangdong, China spans 5,000 m2, with 3 production lines and a team of 100 employees.",
   },
   {
-    q: "How many years of experience does ADA Ceramics have?",
-    a: "Our manufacturing heritage spans 30+ years, beginning as a family workshop in 1990 and growing into an independent export brand serving clients in over 50 countries.",
+    q: "What are ADA Ceramics' production roots?",
+    a: "ADA Ceramics' production roots trace to a family ceramic workshop founded in 1990. Chaozhou Ada Ceramics Co., Ltd. was registered on 2022-11-10.",
   },
   {
-    q: "What makes ADA Ceramics a reliable supply partner?",
-    a: "We combine FDA and LFGB food-safe compliance, audited quality control, a dedicated foreign-trade team and consistent on-time delivery, supporting long-term wholesale and OEM partnerships.",
+    q: "What food-contact documentation can you provide?",
+    a: "We can provide third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request. Batch inspection records are kept for every order.",
   },
   {
     q: "Can ADA Ceramics support brand and enterprise cooperation?",
@@ -96,6 +92,7 @@ const FAQS: SiloFaqItem[] = [
 ]
 
 export function AboutClient({ locale }: AboutClientProps) {
+  const timelineLocale = locales.find((supportedLocale) => supportedLocale === locale) ?? "en"
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -121,12 +118,13 @@ export function AboutClient({ locale }: AboutClientProps) {
 
           <div className="mt-8 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
-              <h1 className="font-serif text-3xl md:text-4xl lg:text-5xl font-bold text-[#1a1a2e] leading-tight text-balance">
+              <h1 className="font-serif text-3xl md:text-4xl lg:text-5xl font-bold text-[#1a1a2e] leading-tight text-balance lg:max-w-lg">
                 About ADA Ceramics | Professional Ceramic Tableware Manufacturer &amp; Supplier
               </h1>
               <p className="mt-6 text-lg text-muted-foreground leading-relaxed text-pretty">
-                A trusted, manufacturer-backed ceramic brand with 30+ years of heritage — partnering
-                with global businesses through reliable supply, certified quality and dedicated service.
+                A trusted, manufacturer-backed ceramic brand with 30+ years of ceramic craftsmanship from our family workshop — partnering with global businesses through reliable
+                <br className="hidden lg:block" />{" "}
+                supply, certified quality and dedicated service.
               </p>
               <div className="mt-8 flex flex-wrap gap-4">
                 <Link
@@ -158,24 +156,24 @@ export function AboutClient({ locale }: AboutClientProps) {
         </div>
       </section>
 
-      {/* 3. Brand 30+ Years Development History */}
-      <section className="py-16 lg:py-20 bg-white">
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-14">
-            <p className="text-[#8b7355] font-semibold mb-2">Our Journey</p>
-            <h2 className="font-serif text-2xl sm:text-3xl text-[#1a1a2e] text-balance">
-              30+ Years of Brand Development
+      {/* 3. Brand Journey Timeline */}
+      <section className="notranslate bg-white py-16 lg:py-20" translate="no">
+        <div className="mx-auto max-w-xl px-4 sm:px-0">
+          <div className="mb-9 text-center sm:mb-8">
+            <p className="mb-1.5 text-xs font-semibold text-[#8b7355]">{t(timelineLocale, "about.journey.eyebrow")}</p>
+            <h2 className="font-serif text-xl text-[#1a1a2e] text-balance sm:text-2xl">
+              {t(timelineLocale, "about.journey.heading")}
             </h2>
           </div>
-          <ol className="relative border-l-2 border-[#8b7355]/20 ml-3 space-y-10">
-            {MILESTONES.map((m) => (
-              <li key={m.year} className="relative pl-8">
-                <span className="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-[#8b7355] ring-4 ring-white" />
-                <div className="flex items-baseline gap-3 flex-wrap">
-                  <span className="font-serif text-xl font-bold text-[#8b7355]">{m.year}</span>
-                  <h3 className="text-lg font-semibold text-[#1a1a2e]">{m.title}</h3>
+          <ol className="relative ml-10 space-y-5 border-l border-[#8b7355]/25 sm:space-y-[18px]">
+            {MILESTONES.map((year) => (
+              <li key={year} className="relative pl-5 sm:pl-6">
+                <span className="absolute -left-[6px] top-[5px] h-3 w-3 rounded-full bg-[#8b7355] ring-4 ring-white" />
+                <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
+                  <span className="font-serif text-sm font-bold text-[#8b7355]">{year}</span>
+                  <h3 className="text-sm font-semibold text-[#1a1a2e]">{t(timelineLocale, `about.journey.${year}.title`)}</h3>
                 </div>
-                <p className="mt-1.5 text-muted-foreground leading-relaxed">{m.desc}</p>
+                <p className="mt-1 text-xs leading-relaxed text-muted-foreground">{t(timelineLocale, `about.journey.${year}.desc`)}</p>
               </li>
             ))}
           </ol>

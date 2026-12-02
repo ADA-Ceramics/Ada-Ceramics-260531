@@ -54,17 +54,29 @@ export function WhatsAppFloat({
     // 三项全部必填，任一为空则不提交（input 自带 required 已拦截，这里二次兜底）
     if (!c || !m || !r) return
 
-    // 预填充采购需求逻辑保持不变
     const message = `我是${c}，邮箱${m}，想咨询${r}`
     const href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`
 
     setSubmitting(true)
     try {
-      // 第一步（必等异步）：复用全站 contact 表单已验证通过的邮件通道（/api/contact，Resend）。
-      // payload 字段结构与全站 contact 表单完全一致：fullName / company / email / phone / category / quantity / details。
+      // 在点击事件仍有用户激活权限时先打开 WhatsApp，避免等待异步邮件请求后被浏览器拦截弹窗。
+      const whatsappWindow = window.open(href, "_blank")
+      if (whatsappWindow) {
+        whatsappWindow.opener = null
+      } else {
+        window.location.assign(href)
+      }
+
+      setOpen(false)
+      setCompany("")
+      setEmail("")
+      setRequirement("")
+
+      // WhatsApp 跳转不再依赖邮件 API 的成功与否；邮件以 best-effort 方式发送。
       const res = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
+        keepalive: true,
         body: JSON.stringify({
           fullName: c,
           company: c,
@@ -75,25 +87,12 @@ export function WhatsAppFloat({
           details: r,
         }),
       })
-
       const data = await res.json()
-
-      // 第二步：必须等邮件发送成功回调返回后，才执行 WhatsApp 跳转（严格串行，非并行）
-      if (res.ok && data.success) {
-        window.open(href, "_blank", "noopener,noreferrer")
-        setOpen(false)
-        setCompany("")
-        setEmail("")
-        setRequirement("")
-      } else {
-        // 邮件发送失败：不跳转，透出服务端真实错误（与全站 contact 表单一致）
-        console.error("提交失败", data)
-        alert("Failed to send message: " + (data.error || "Please try again"))
+      if (!res.ok || !data.success) {
+        console.error("WhatsApp opened, but inquiry email could not be sent:", data)
       }
     } catch (err) {
-      // 网络异常：同样不跳转 WhatsApp
-      console.error("Error submitting form:", err)
-      alert("Network error, please try again later")
+      console.error("WhatsApp opened, but inquiry email could not be sent:", err)
     } finally {
       setSubmitting(false)
     }

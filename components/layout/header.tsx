@@ -33,6 +33,7 @@ declare global {
           }, elementId: string): void;
           InlineLayout: {
             SIMPLE: number;
+            HORIZONTAL: number;
           };
         };
       };

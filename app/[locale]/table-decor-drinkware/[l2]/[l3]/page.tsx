@@ -21,12 +21,12 @@ export async function generateMetadata({
   const title = `${name} | Wholesale ${config.label} | ADA Ceramics`
   const description =
     detail.description?.trim() ||
-    `Wholesale ${name} direct from a Chaozhou ceramic factory. FDA & LFGB certified, food-safe, low MOQ and full OEM/ODM customization with custom logo printing for cafés, hospitality and retail brands.`
+    `Wholesale ${name} from Chaozhou, China, with OEM/ODM customization and custom logo printing for cafés, hospitality and retail brands. Third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request.`
 
   return {
     title,
     description,
-    keywords: `wholesale ${name}, bulk ${config.keyword}, ${config.keyword} supplier, custom ${config.keyword}, OEM ODM ${config.keyword}, private label ${config.keyword}, custom logo ${config.keyword}, wholesale drinkware manufacturer, FDA LFGB ${config.keyword}, low MOQ ${config.keyword}`,
+    keywords: `wholesale ${name}, bulk ${config.keyword}, ${config.keyword} supplier, custom ${config.keyword}, OEM ODM ${config.keyword}, private label ${config.keyword}, custom logo ${config.keyword}, wholesale drinkware manufacturer, food-contact test reports ${config.keyword}, low MOQ ${config.keyword}`,
     alternates: {
       canonical: `https://www.adaceramics.com/${locale}/${PARENT_SLUG}/${l2}/${l3}`,
     },

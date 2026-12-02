@@ -57,9 +57,9 @@ const ramekinBowls: L2Config = {
   h1: "Wholesale Ceramic Ramekin Bowls for Soufflé, Crème Brûlée & Commercial Catering",
   metaTitle: "Wholesale Ceramic Ramekin Bowls | Bulk Oven-Safe Bakeware Supplier",
   metaDescription:
-    "Bulk oven-safe ceramic ramekins direct from Chaozhou factory. Ideal for soufflés, dipping sauces & restaurant catering. FDA-approved wholesale pricing.",
+    "Bulk oven-safe ceramic ramekins from Chaozhou, China for soufflés, dipping sauces and restaurant catering. Third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request.",
   metaKeywords:
-    "wholesale ramekins, bulk ceramic ramekins, ceramic ramekin bowls supplier, commercial baking ramekins, oven-safe ramekins, soufflé ramekins wholesale, crème brûlée dishes bulk, dipping sauce pots wholesale, OEM custom branded ramekins, FDA LFGB ramekins",
+    "wholesale ramekins, bulk ceramic ramekins, ceramic ramekin bowls supplier, commercial baking ramekins, oven-safe ramekins, soufflé ramekins wholesale, crème brûlée dishes bulk, dipping sauce pots wholesale, OEM custom branded ramekins,  ramekins",
   bannerImage: "/white-ceramic-ramekins-bakeware-subcat-wholesale.webp",
   intro:
     "ADA Ceramics offers oven-safe ceramic ramekin bowls in commercial sizes for soufflés, crème brûlée, dipping sauces and daily catering. High-fired for thermal shock resistance, easy to clean, with low MOQs, bulk order options and full OEM/ODM branding support for wholesale buyers.",
@@ -70,7 +70,7 @@ const ramekinBowls: L2Config = {
     customService:
       "As a full OEM/ODM manufacturer we customize ramekin capacity, rim profile, fluting, glaze colour, embossed logos and retail-ready packaging to your specification. Send artwork for branded ramekins, match a signature glaze, or commission new mold development for an exclusive shape. Low minimum order quantities let importers and private-label brands trial fresh ramekin ranges, and our in-house sampling team delivers approved pre-production samples quickly to protect your launch timeline.",
     qualityLogistics:
-      "Every ramekin order is produced under strict QC with FDA and LFGB food-contact certification, thermal testing and reinforced export packaging engineered for long-haul ocean freight. Our logistics team consolidates mixed bakeware loads, manages documentation and ships worldwide from Chaozhou, China on flexible FOB and CIF terms.",
+      "Every ramekin order is produced under strict QC with third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request, thermal testing and reinforced export packaging engineered for long-haul ocean freight. Our logistics team consolidates mixed bakeware loads, manages documentation and ships worldwide from Chaozhou, China on flexible FOB and CIF terms.",
     siloGuide:
       "Need larger oven-to-table pieces? Browse our Baking Dishes & Casseroles and Loaf, Pie & Pizza Pans sub-categories within the Bakeware Silo, or explore the Dinnerware and Table Decor & Drinkware Silos for plates, bowls and drinkware.",
   },
@@ -103,7 +103,7 @@ const ramekinBowls: L2Config = {
     },
     {
       q: "Are your ramekins microwave and dishwasher safe?",
-      a: "Our ceramic ramekins are microwave and dishwasher safe under normal use, and FDA/LFGB certified as food-contact safe for global markets.",
+      a: "Our ceramic ramekins are microwave and dishwasher safe under normal use. Third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date are available on request.",
     },
   ],
 }
@@ -118,12 +118,12 @@ const bakingDishes: L2Config = {
   h1: "Wholesale Ceramic Baking Dishes & Casseroles for Oven-to-Table Service",
   metaTitle: "Wholesale Oven-Safe Bakeware | Ceramic Baking Dishes Bulk",
   metaDescription:
-    "Bulk oven-to-table ceramic baking dishes direct from Chaozhou factory. Ideal for restaurants, caterers, FDA-approved.",
+    "Bulk oven-to-table ceramic baking dishes from Chaozhou, China for restaurants and caterers. Third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request.",
   metaKeywords:
     "wholesale baking dishes, bulk ceramic casseroles, ceramic casserole dish manufacturer, oven-to-table bakeware supplier, lasagne gratin dishes wholesale, lidded casserole supplier, thermal shock resistant baking dish, OEM custom casseroles, restaurant casserole dishes bulk, lead-free glaze bakeware",
   bannerImage: "/wholesale-bakeware.webp",
   intro:
-    "ADA Ceramics is your Chaozhou-based OEM/ODM manufacturer for bulk ceramic baking dishes and casseroles. Our commercial-grade oven-to-table bakeware meets FDA/LFGB standards, with low MOQs and custom branding for wholesale buyers.",
+    "ADA Ceramics supplies bulk ceramic baking dishes and casseroles from Chaozhou, Guangdong, China, with OEM/ODM customization. Third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request.",
   seo: {
     h2: "Wholesale Ceramic Baking Dishes & Casseroles for Professional Kitchens",
     procurementScenario:
@@ -131,7 +131,7 @@ const bakingDishes: L2Config = {
     customService:
       "Our OEM/ODM service customizes dish dimensions and capacity, handle styling, lid options, glaze colour, embossed branding and retail gift packaging. Submit artwork for branded casseroles, match a signature colour, or develop new molds for an exclusive bakeware line. Low minimum order quantities let buyers trial new ranges, and our sampling team delivers approved pre-production samples fast to keep launches on schedule.",
     qualityLogistics:
-      "All baking dishes are produced under strict QC with FDA and LFGB food-contact certification, thermal testing and reinforced export packaging built for ocean freight. Our logistics team consolidates mixed bakeware loads, handles documentation and ships worldwide from Chaozhou, China on flexible FOB and CIF terms.",
+      "All baking dishes are produced under strict QC with third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request, thermal testing and reinforced export packaging built for ocean freight. Our logistics team consolidates mixed bakeware loads, handles documentation and ships worldwide from Chaozhou, China on flexible FOB and CIF terms.",
     siloGuide:
       "Looking for individual portions or flat bakeware? Explore our Ramekin Bowls and Loaf, Pie & Pizza Pans sub-categories within the Bakeware Silo, or visit the Dinnerware and Table Decor & Drinkware Silos for complementary ranges.",
   },
@@ -164,7 +164,7 @@ const bakingDishes: L2Config = {
     },
     {
       q: "Are your baking dishes microwave and dishwasher safe?",
-      a: "Our ceramic baking dishes are microwave and dishwasher safe under normal use, and FDA/LFGB certified as food-contact safe for global markets.",
+      a: "Our ceramic baking dishes are microwave and dishwasher safe under normal use. Third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date are available on request.",
     },
   ],
 }
@@ -181,7 +181,7 @@ const piePizzaPans: L2Config = {
   metaDescription:
     "wholesale loaf pans, bulk pizza pans, ceramic bakeware supplier, Chaozhou baking pan manufacturer.",
   metaKeywords:
-    "wholesale loaf pans, bulk ceramic pizza pans, ceramic pie dish supplier, loaf bread pan manufacturer, quiche dish wholesale, bakery supply bakeware, oven-safe ceramic baking pans, OEM custom baking pans, factory direct bakeware, FDA LFGB pizza pans",
+    "wholesale loaf pans, bulk ceramic pizza pans, ceramic pie dish supplier, loaf bread pan manufacturer, quiche dish wholesale, bakery supply bakeware, oven-safe ceramic baking pans, OEM custom baking pans, factory direct bakeware,  pizza pans",
   bannerImage: "/amazon-hotsell-ceramic.webp",
   intro:
     "ADA Ceramics manufactures oven-safe ceramic loaf, pie & pizza pans for bakeries, commercial kitchens and homeware retailers. High-fired for uniform browning and thermal-shock resistance, these bakeware pans deliver steady baking results for bulk batches. We offer low MOQ wholesale supply plus full OEM/ODM custom sizing, glaze color and logo branding.",
@@ -192,7 +192,7 @@ const piePizzaPans: L2Config = {
     customService:
       "Our OEM/ODM service customizes pan diameter, depth, fluting, glaze colour, embossed logos and retail gift packaging. Send artwork for branded pans, match a signature colour, or commission new mold development for an exclusive design. Low minimum order quantities let buyers test new ranges, and our sampling team produces approved pre-production samples quickly to keep launches on track.",
     qualityLogistics:
-      "All loaf, pie and pizza pans are produced under strict QC with FDA and LFGB food-contact certification, thermal testing and reinforced export packaging for ocean freight. Our logistics team consolidates mixed bakeware loads, manages documentation and ships worldwide from Chaozhou, China on flexible FOB and CIF terms.",
+      "All loaf, pie and pizza pans are produced under strict QC with third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request, thermal testing and reinforced export packaging for ocean freight. Our logistics team consolidates mixed bakeware loads, manages documentation and ships worldwide from Chaozhou, China on flexible FOB and CIF terms.",
     siloGuide:
       "Need individual portions or deeper bakers? Explore our Ramekin Bowls and Baking Dishes & Casseroles sub-categories within the Bakeware Silo, or browse the Dinnerware and Table Decor & Drinkware Silos for plates and drinkware.",
   },
@@ -225,7 +225,7 @@ const piePizzaPans: L2Config = {
     },
     {
       q: "Are your baking pans dishwasher safe?",
-      a: "Our ceramic loaf, pie and pizza pans are dishwasher safe under normal use, and FDA/LFGB certified as food-contact safe for international markets.",
+      a: "Our ceramic loaf, pie and pizza pans are dishwasher safe under normal use. Third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date are available on request.",
     },
   ],
 }
@@ -244,9 +244,9 @@ const dinnerwarePlates: L2Config = {
   h1: "Wholesale Ceramic Plates for Restaurants, Hotels & Catering",
   metaTitle: "Wholesale Ceramic Dinner, Side & Dessert Plates | Bulk Dinnerware",
   metaDescription:
-    "Chip-resistant bulk ceramic plates from Chaozhou factory. Multi-use dinner, dessert, side plates for hotels, restaurants. FDA/LFGB safe, low MOQ, full OEM/ODM.",
+    "Chip-resistant bulk ceramic plates from Chaozhou, China for hotels and restaurants, with OEM/ODM customization. Third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request.",
   metaKeywords:
-    "wholesale ceramic plates, bulk dinner plates, ceramic dinner plate manufacturer, restaurant plates supplier, dessert side plates wholesale, charger plates bulk, coupe plates supplier, chip-resistant restaurant plates, custom logo dinner plates, OEM private label plates, hotel catering plates bulk, FDA LFGB ceramic plates",
+    "wholesale ceramic plates, bulk dinner plates, ceramic dinner plate manufacturer, restaurant plates supplier, dessert side plates wholesale, charger plates bulk, coupe plates supplier, chip-resistant restaurant plates, custom logo dinner plates, OEM private label plates, hotel catering plates bulk, food-contact reports on request",
   bannerImage: "/wholesale-plates.webp",
   intro:
     "ADA Ceramics offers chip-resistant ceramic plates in commercial sizes for dinner, dessert, side and charger plating. High-fired dense bodies with stain-proof smooth glaze withstand repeated stacking, dishwashing and daily use for hotels, restaurants and catering teams. We provide low MOQ bulk orders and complete OEM/ODM custom branding for global wholesale buyers.",
@@ -257,7 +257,7 @@ const dinnerwarePlates: L2Config = {
     customService:
       "As a full OEM/ODM manufacturer we customize plate diameter, rim profile, coupe or rimmed shape, glaze colour, embossed or printed logos and retail-ready packaging. Send artwork for branded plates, match a signature glaze, or commission new mold development for an exclusive shape. Low minimum order quantities let importers and private-label brands trial new ranges, and our sampling team delivers approved pre-production samples quickly to protect launch timelines.",
     qualityLogistics:
-      "Every plate order is produced under strict QC with FDA and LFGB food-contact certification, edge-impact testing and reinforced export packaging engineered for long-haul ocean freight. Our logistics team consolidates mixed dinnerware loads, manages documentation and ships worldwide from Chaozhou, China on flexible FOB and CIF terms.",
+      "Every plate order is produced under strict QC with third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request, edge-impact testing and reinforced export packaging engineered for long-haul ocean freight. Our logistics team consolidates mixed dinnerware loads, manages documentation and ships worldwide from Chaozhou, China on flexible FOB and CIF terms.",
     siloGuide:
       "Need matching bowls or full table programs? Browse our Bowls, Dinnerware Sets and Serve Dishes sub-categories within the Dinnerware Silo, or explore the Bakeware and Table Decor & Drinkware Silos for oven dishes and drinkware.",
   },
@@ -290,7 +290,7 @@ const dinnerwarePlates: L2Config = {
     },
     {
       q: "Are your plates dishwasher and microwave safe?",
-      a: "Our ceramic plates are dishwasher and microwave safe under normal use, and FDA/LFGB certified as food-contact safe for global markets.",
+      a: "Our ceramic plates are dishwasher and microwave safe under normal use. Third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date are available on request.",
     },
   ],
 }
@@ -303,11 +303,11 @@ const dinnerwareBowls: L2Config = {
   productCategorySlugs: ["wholesale-bowls", "bowls"],
   keyword: "wholesale ceramic bowls",
   h1: "Wholesale Ceramic Bowls for Restaurants, Hotels & Catering Businesses ",
-  metaTitle: "Wholesale Ceramic Bowls | FDA LFGB Bulk Soup & Ramen Bowls for Restaurants",
+  metaTitle: "Wholesale Ceramic Bowls |  Bulk Soup & Ramen Bowls for Restaurants",
   metaDescription:
-    "Durable chip-resistant bulk ceramic bowls made in Chaozhou factory. Multi-purpose soup, salad, ramen and snack bowls ideal for hotels, restaurants and catering businesses. FDA & LFGB food safe, low MOQ bulk supply, with OEM/ODM support, glaze and sizing.",
+    "Durable chip-resistant bulk ceramic bowls made in Chaozhou, China for hotels, restaurants and catering businesses, with OEM/ODM support. Third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request.",
   metaKeywords:
-    "wholesale ceramic bowls, bulk soup bowls, ceramic salad bowl supplier, ramen noodle bowl manufacturer, cereal bowls wholesale, pasta bowls bulk, rice snack bowls supplier, custom logo bowls, OEM ODM ceramic bowls, restaurant catering bowls bulk, low MOQ ceramic bowls, FDA LFGB bowls",
+    "wholesale ceramic bowls, bulk soup bowls, ceramic salad bowl supplier, ramen noodle bowl manufacturer, cereal bowls wholesale, pasta bowls bulk, rice snack bowls supplier, custom logo bowls, OEM ODM ceramic bowls, restaurant catering bowls bulk, low MOQ ceramic bowls, food-contact reports on request",
   bannerImage: "/wholesale-bowls.webp",
   intro:
     "ADA Ceramics provides chip-resistant ceramic bowls in commercial sizes for soup, salad, ramen, rice and snack service. High-temperature fired dense bodies paired with stain-proof smooth glaze deliver long-lasting performance for daily hotel, restaurant and catering use. We offer low MOQ bulk orders and complete OEM/ODM custom branding for global wholesale buyers.",
@@ -318,7 +318,7 @@ const dinnerwareBowls: L2Config = {
     customService:
       "As a full OEM/ODM manufacturer we customize bowl capacity, depth, rim profile, glaze colour, embossed or printed logos and retail-ready packaging. Send artwork for branded bowls, match a signature glaze, or commission new mold development for an exclusive shape. Low minimum order quantities let importers and private-label brands trial new ranges, and our sampling team delivers approved pre-production samples quickly.",
     qualityLogistics:
-      "Every bowl order is produced under strict QC with FDA and LFGB food-contact certification, impact testing and reinforced export packaging engineered for ocean freight. Our logistics team consolidates mixed dinnerware loads, manages documentation and ships worldwide from Chaozhou, China on flexible FOB and CIF terms.",
+      "Every bowl order is produced under strict QC with third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request, impact testing and reinforced export packaging engineered for ocean freight. Our logistics team consolidates mixed dinnerware loads, manages documentation and ships worldwide from Chaozhou, China on flexible FOB and CIF terms.",
     siloGuide:
       "Need matching plates or full table programs? Browse our Plates, Dinnerware Sets and Serve Dishes sub-categories within the Dinnerware Silo, or explore the Bakeware and Table Decor & Drinkware Silos for oven dishes and drinkware.",
   },
@@ -351,7 +351,7 @@ const dinnerwareBowls: L2Config = {
     },
     {
       q: "Are your bowls dishwasher and microwave safe?",
-      a: "Our ceramic bowls are dishwasher and microwave safe under normal use, and FDA/LFGB certified as food-contact safe for global markets.",
+      a: "Our ceramic bowls are dishwasher and microwave safe under normal use. Third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date are available on request.",
     },
   ],
 }
@@ -363,12 +363,12 @@ const dinnerwareSets: L2Config = {
   label: "Dinnerware Sets",
   productCategorySlugs: ["wholesale-dinnerware-sets", "dinnerware-sets"],
   keyword: "dinnerware sets",
-  h1: "Wholesale FDA LFGB Ceramic Dinnerware Sets for Hotels, Retail & Private Label OEM",
-  metaTitle: "Wholesale Ceramic Dinnerware Sets | FDA LFGB Bulk Matched Tableware for Hotels",
+  h1: "Wholesale  Ceramic Dinnerware Sets for Hotels, Retail & Private Label OEM",
+  metaTitle: "Wholesale Ceramic Dinnerware Sets |  Bulk Matched Tableware for Hotels",
   metaDescription:
-    "Complete matched ceramic dinnerware sets supplied by Chaozhou factory. Coordinated plates, bowls and mugs suit hotel catering, retail shops and private-label brands. FDA & LFGB food safe, low MOQ bulk orders, with full OEM & ODM custom glaze, logo and sizing service.",
+    "Complete matched ceramic dinnerware sets supplied from Chaozhou, China for hospitality, retail and private-label buyers, with OEM/ODM customization. Third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request.",
   metaKeywords:
-    "wholesale ceramic dinnerware sets, bulk matched tableware, hotel dinnerware supplier, porcelain dinner set manufacturer, coupe dinner sets wholesale, stackable dinnerware sets, retail gift dinner sets, private label OEM dinner sets, custom branded dinnerware collection, commercial catering tableware, low MOQ custom tableware factory, FDA LFGB dinnerware sets",
+    "wholesale ceramic dinnerware sets, bulk matched tableware, hotel dinnerware supplier, porcelain dinner set manufacturer, coupe dinner sets wholesale, stackable dinnerware sets, retail gift dinner sets, private label OEM dinner sets, custom branded dinnerware collection, commercial catering tableware, low MOQ custom tableware factory, food-contact reports on request",
   bannerImage: "/wholesale-dinnerware-sets.webp",
   intro:
     "ADA Ceramics produces fully coordinated ceramic dinnerware sets with matching plates, bowls and mugs under unified durable glaze. High-fired for solid durability and even finish, these tableware sets meet hotel dining standards, retail gift lines and private-label collections. We offer low MOQ bulk orders and full OEM/ODM custom glaze, logo and sizing solutions.",
@@ -379,7 +379,7 @@ const dinnerwareSets: L2Config = {
     customService:
       "As a full OEM/ODM manufacturer we configure set composition (piece count, shapes, capacities), glaze colour, decal or embossed branding and retail gift packaging. Build an exclusive collection from new molds, match a signature colourway, or adapt an existing range for your market. Low minimum order quantities let private-label brands trial fresh set concepts, with fast approved pre-production samples.",
     qualityLogistics:
-      "Every dinnerware set is produced under strict QC with FDA and LFGB food-contact certification, impact testing and reinforced retail-ready export packaging engineered for ocean freight. Our logistics team consolidates mixed loads, manages documentation and ships worldwide from Chaozhou, China on flexible FOB and CIF terms.",
+      "Every dinnerware set is produced under strict QC with third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request, impact testing and reinforced retail-ready export packaging engineered for ocean freight. Our logistics team consolidates mixed loads, manages documentation and ships worldwide from Chaozhou, China on flexible FOB and CIF terms.",
     siloGuide:
       "Want to build sets from individual pieces? Browse our Plates, Bowls and Serve Dishes sub-categories within the Dinnerware Silo, or explore the Bakeware and Table Decor & Drinkware Silos for oven dishes and drinkware.",
   },
@@ -412,7 +412,7 @@ const dinnerwareSets: L2Config = {
     },
     {
       q: "Are your dinnerware sets dishwasher and microwave safe?",
-      a: "Our ceramic dinnerware sets are dishwasher and microwave safe under normal use, and FDA/LFGB certified as food-contact safe for global markets.",
+      a: "Our ceramic dinnerware sets are dishwasher and microwave safe under normal use. Third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date are available on request.",
     },
   ],
 }
@@ -424,12 +424,12 @@ const dinnerwareServeDishes: L2Config = {
   label: "Serve Dishes",
   productCategorySlugs: ["oval-serving-plates", "serve-dishes", "serving-dishes"],
   keyword: "serve dishes",
-  h1: "Wholesale FDA LFGB Ceramic Serving Dishes & Platters for Buffet, Banquet & Catering",
-  metaTitle: "Wholesale Ceramic Serving Dishes | FDA LFGB Bulk Platters & Bowls for Buffets",
+  h1: "Wholesale  Ceramic Serving Dishes & Platters for Buffet, Banquet & Catering",
+  metaTitle: "Wholesale Ceramic Serving Dishes |  Bulk Platters & Bowls for Buffets",
   metaDescription:
-    "Oven-safe ceramic serving dishes and platters supplied by Chaozhou factory. Oval platters, serving bowls and buffet trays fit hotel banquets, restaurant buffets and catering businesses. FDA & LFGB food safe, low MOQ bulk supply, supporting full OEM & ODM custom size, glaze and logo branding.",
+    "Oven-safe ceramic serving dishes and platters supplied from Chaozhou, China for hotels, restaurants and catering businesses, with OEM/ODM customization. Third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request.",
   metaKeywords:
-    "wholesale serve dishes, bulk ceramic serving platters, ceramic serveware supplier, oval platters wholesale, buffet serving bowls bulk, banquet platters supplier, family-style serving dishes, custom branded serveware, OEM ODM serving platters, restaurant catering serveware, FDA LFGB serving dishes",
+    "wholesale serve dishes, bulk ceramic serving platters, ceramic serveware supplier, oval platters wholesale, buffet serving bowls bulk, banquet platters supplier, family-style serving dishes, custom branded serveware, OEM ODM serving platters, restaurant catering serveware, food-contact reports on request",
   bannerImage: "/ceramic-plates-for-catering-service.webp",
   intro:
     "ADA Ceramics provides oven-safe ceramic serving dishes, oval platters and serving bowls for buffets, banquets and family-style catering. High-fired for thermal shock resistance and elegant glaze finish, these serving ware seamlessly transfer from oven to table with premium display effect. We offer low MOQ bulk orders and complete OEM/ODM custom logo, glaze and sizing branding solutions.",
@@ -440,7 +440,7 @@ const dinnerwareServeDishes: L2Config = {
     customService:
       "As a full OEM/ODM manufacturer we customize platter dimensions and depth, rim profile, glaze colour, embossed or printed logos and packaging. Send artwork for branded serveware, match a signature glaze, or commission new mold development for exclusive presentation pieces. Low minimum order quantities let buyers trial new ranges, with fast approved pre-production samples.",
     qualityLogistics:
-      "Every serve dish order is produced under strict QC with FDA and LFGB food-contact certification, thermal testing and reinforced export packaging engineered for long-haul ocean freight. Our logistics team consolidates mixed dinnerware loads, manages documentation and ships worldwide from Chaozhou, China on flexible FOB and CIF terms.",
+      "Every serve dish order is produced under strict QC with third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request, thermal testing and reinforced export packaging engineered for long-haul ocean freight. Our logistics team consolidates mixed dinnerware loads, manages documentation and ships worldwide from Chaozhou, China on flexible FOB and CIF terms.",
     siloGuide:
       "Need everyday plates and bowls too? Browse our Plates, Bowls and Dinnerware Sets sub-categories within the Dinnerware Silo, or explore the Bakeware and Table Decor & Drinkware Silos for oven dishes and drinkware.",
   },
@@ -473,7 +473,7 @@ const dinnerwareServeDishes: L2Config = {
     },
     {
       q: "Are your serve dishes dishwasher safe?",
-      a: "Our ceramic serve dishes are dishwasher safe under normal use, and FDA/LFGB certified as food-contact safe for international markets.",
+      a: "Our ceramic serve dishes are dishwasher safe under normal use. Third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date are available on request.",
     },
   ],
 }
@@ -489,12 +489,12 @@ const tableCupsMugs: L2Config = {
   label: "Cups & Mugs",
   productCategorySlugs: ["wholesale-cups-mugs", "cups-mugs"],
   keyword: "cups and mugs",
-  h1: "Wholesale FDA LFGB Ceramic Cups & Mugs for Cafés, Hotels & Custom Branded Gifting",
-  metaTitle: "Wholesale Ceramic Cups & Mugs | FDA LFGB Bulk Coffee Mugs for Cafés & Hotels",
+  h1: "Wholesale  Ceramic Cups & Mugs for Cafés, Hotels & Custom Branded Gifting",
+  metaTitle: "Wholesale Ceramic Cups & Mugs |  Bulk Coffee Mugs for Cafés & Hotels",
   metaDescription:
-    "Durable ceramic cups and mugs in bulk direct from a Chaozhou factory. Coffee mugs, cappuccino cups and saucers for cafés, hotels and branded gifting. Low MOQ, FDA/LFGB certified, full OEM/ODM custom logo printing.",
+    "Durable ceramic cups and mugs in bulk direct from a Chaozhou factory. Coffee mugs, cappuccino cups and saucers for cafés, hotels and branded gifting. Low MOQ, third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request, full OEM/ODM custom logo printing.",
   metaKeywords:
-    "custom ceramic mugs wholesale, bulk coffee mugs, ceramic mug manufacturer, cappuccino cups saucers supplier, espresso cups wholesale, custom logo mugs bulk, branded gift mugs, sublimation mugs wholesale, OEM ceramic mugs, private label drinkware, café branded mugs bulk, FDA LFGB mugs",
+    "custom ceramic mugs wholesale, bulk coffee mugs, ceramic mug manufacturer, cappuccino cups saucers supplier, espresso cups wholesale, custom logo mugs bulk, branded gift mugs, sublimation mugs wholesale, OEM ceramic mugs, private label drinkware, café branded mugs bulk, food-contact reports on request",
   bannerImage: "/coffee-cup-cafe.webp",
   intro:
     "ADA Ceramics supplies durable ceramic cups and mugs in café-ready shapes for coffee, cappuccino, tea and branded gifting. Each piece is high-temperature fired for a dense, chip-resistant body and a smooth, stain-resistant glaze built for constant café service, dishwashing and retail handling, with low MOQs and full OEM/ODM logo printing.",
@@ -505,7 +505,7 @@ const tableCupsMugs: L2Config = {
     customService:
       "As a full OEM/ODM manufacturer we customize mug shape, handle style, capacity, glaze colour, decal or pad-printed logos and retail-ready packaging. Send artwork for branded coffee programs, match a seasonal palette, or commission new mold development for an exclusive mug. Low minimum order quantities let cafés and private-label brands trial fresh ranges, with fast approved pre-production samples.",
     qualityLogistics:
-      "Every cup and mug order is produced under strict QC with FDA and LFGB food-contact certification, edge-impact testing and reinforced fragile-rated export packaging engineered for ocean freight. Our logistics team consolidates mixed decor loads, manages documentation and ships worldwide from Chaozhou, China on flexible FOB and CIF terms.",
+      "Every cup and mug order is produced under strict QC with third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request, edge-impact testing and reinforced fragile-rated export packaging engineered for ocean freight. Our logistics team consolidates mixed decor loads, manages documentation and ships worldwide from Chaozhou, China on flexible FOB and CIF terms.",
     siloGuide:
       "Building a full table program? Browse our Vases, Storage & Condiment Jars, Serving Trays and Candle Holders sub-categories within the Table Decor & Drinkware Silo, or explore the Dinnerware and Bakeware Silos for plates and oven dishes.",
   },
@@ -534,7 +534,7 @@ const tableCupsMugs: L2Config = {
     },
     {
       q: "Are your mugs food-safe and dishwasher safe?",
-      a: "Yes. Our cups and mugs are FDA and LFGB certified, lead and cadmium safe, and dishwasher and microwave safe under normal use.",
+      a: "We can provide third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request.",
     },
     {
       q: "How are mugs packed for export?",
@@ -614,7 +614,7 @@ const tableStorageJars: L2Config = {
   h1: "Wholesale Ceramic Storage & Condiment Jars for Kitchens, Delis & Retail",
   metaTitle: "Wholesale Ceramic Storage & Condiment Jars | Bulk Sealed Jars",
   metaDescription:
-    "Sealed ceramic storage and condiment jars in bulk direct from a Chaozhou factory. Canisters, spice and sauce jars for kitchens, delis and retail. Low MOQ, FDA/LFGB certified, full OEM/ODM customization.",
+    "Sealed ceramic storage and condiment jars in bulk direct from a Chaozhou factory. Canisters, spice and sauce jars for kitchens, delis and retail. Low MOQ, third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request, full OEM/ODM customization.",
   metaKeywords:
     "wholesale ceramic storage jars, bulk airtight canisters, ceramic condiment jars supplier, spice jars wholesale, sauce condiment pots bulk, sealed storage jar manufacturer, deli pantry storage jars, custom branded jars, OEM ODM ceramic jars, retail kitchen storage jars, food-safe ceramic canisters",
   bannerImage: "/custom-color-glaze-ceramic.webp",
@@ -627,7 +627,7 @@ const tableStorageJars: L2Config = {
     customService:
       "As a full OEM/ODM manufacturer we customize jar capacity, lid type and seal, glaze colour, embossed or printed branding and retail-ready packaging. Match a kitchen range, develop an exclusive canister shape from new molds, or adapt an existing line for your market. Low minimum order quantities let buyers trial fresh ranges, with fast approved pre-production samples.",
     qualityLogistics:
-      "Every jar order is produced under strict QC with FDA and LFGB food-contact certification, seal testing and reinforced fragile-rated export packaging engineered for ocean freight. Our logistics team consolidates mixed decor loads, manages documentation and ships worldwide from Chaozhou, China on flexible FOB and CIF terms.",
+      "Every jar order is produced under strict QC with third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request, seal testing and reinforced fragile-rated export packaging engineered for ocean freight. Our logistics team consolidates mixed decor loads, manages documentation and ships worldwide from Chaozhou, China on flexible FOB and CIF terms.",
     siloGuide:
       "Building a kitchen and table range? Browse our Cups & Mugs, Vases, Serving Trays and Candle Holders sub-categories within the Table Decor & Drinkware Silo, or explore the Dinnerware and Bakeware Silos for tableware.",
   },
@@ -660,7 +660,7 @@ const tableStorageJars: L2Config = {
     },
     {
       q: "Are your jars food-safe and dishwasher safe?",
-      a: "Our ceramic jars are FDA and LFGB certified, lead and cadmium safe, and dishwasher safe under normal use; lids should be washed per their material guidance.",
+      a: "We can provide third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request.",
     },
   ],
 }
@@ -675,7 +675,7 @@ const tableServingTrays: L2Config = {
   h1: "Wholesale Ceramic Serving Trays for Table Presentation & Display",
   metaTitle: "Wholesale Ceramic Serving Trays | Bulk Platters & Display Trays",
   metaDescription:
-    "Ceramic serving trays in bulk direct from a Chaozhou factory. Rectangular, round and tasting trays for cafés, hotels, gifting and retail display. Low MOQ, FDA/LFGB certified, full OEM/ODM customization.",
+    "Ceramic serving trays in bulk direct from a Chaozhou factory. Rectangular, round and tasting trays for cafés, hotels, gifting and retail display. Low MOQ, third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request, full OEM/ODM customization.",
   metaKeywords:
     "wholesale ceramic serving trays, bulk display trays, ceramic tray manufacturer, tasting snack trays supplier, rectangular presentation trays wholesale, round display trays bulk, café hotel service trays, custom branded trays, OEM ODM serving trays, retail decor trays, food-safe ceramic trays",
   bannerImage: "/ceramic-snack-plate-for-home.webp",
@@ -688,7 +688,7 @@ const tableServingTrays: L2Config = {
     customService:
       "As a full OEM/ODM manufacturer we customize tray dimensions, rim profile, glaze colour, surface texture, embossed branding and retail packaging. Match a signature range, develop an exclusive tray shape from new molds, or adapt an existing line. Low minimum order quantities let buyers trial fresh ranges, with fast approved pre-production samples.",
     qualityLogistics:
-      "Every serving tray order ships under strict QC with FDA and LFGB food-contact certification, edge testing and reinforced fragile-rated export packaging engineered for ocean freight. Our logistics team consolidates mixed decor loads, manages documentation and ships worldwide from Chaozhou, China on flexible FOB and CIF terms.",
+      "Every serving tray order ships under strict QC with third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request, edge testing and reinforced fragile-rated export packaging engineered for ocean freight. Our logistics team consolidates mixed decor loads, manages documentation and ships worldwide from Chaozhou, China on flexible FOB and CIF terms.",
     siloGuide:
       "Completing a table range? Browse our Cups & Mugs, Vases, Storage & Condiment Jars and Candle Holders sub-categories within the Table Decor & Drinkware Silo, or explore the Dinnerware and Bakeware Silos for tableware.",
   },
@@ -705,7 +705,7 @@ const tableServingTrays: L2Config = {
   faqs: [
     {
       q: "Are your serving trays food-safe?",
-      a: "Yes. Our serving trays are FDA and LFGB certified, lead and cadmium safe, with a smooth non-porous glaze suitable for direct food contact and table service.",
+      a: "We can provide third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request.",
     },
     {
       q: "What tray shapes and sizes do you offer?",
@@ -721,7 +721,7 @@ const tableServingTrays: L2Config = {
     },
     {
       q: "Are your serving trays dishwasher safe?",
-      a: "Our ceramic serving trays are dishwasher safe under normal use, and FDA/LFGB certified as food-contact safe for international markets.",
+      a: "Our ceramic serving trays are dishwasher safe under normal use. Third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date are available on request.",
     },
   ],
 }
@@ -802,12 +802,12 @@ const oemLogoPrinting: L2Config = {
   h1: "Custom Logo Printing on Ceramics | Branded Tableware Decoration",
   metaTitle: "Custom Logo Printing on Ceramics | Decal & Pad Print Branding",
   metaDescription:
-    "Custom logo printing on ceramic tableware from a Chaozhou OEM factory. Decal, pad and stamp branding for mugs, plates and drinkware. Low MOQ, FDA/LFGB certified, fast sampling for global brands.",
+    "Custom logo printing on ceramic tableware from a Chaozhou OEM factory. Decal, pad and stamp branding for mugs, plates and drinkware. Low MOQ, third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request, fast sampling for global brands.",
   metaKeywords:
     "custom logo printing ceramics, decal logo printing tableware, pad print mugs, silk screen ceramic printing, branded ceramics OEM, private label logo printing, custom logo mugs bulk, custom branded dinnerware, ceramic logo decal supplier, low MOQ custom logo ceramics",
   bannerImage: "/custom-ceramic-tableware-logo-branding-services.webp",
   intro:
-    "ADA Ceramics applies durable custom logo printing to ceramic tableware and drinkware for brands, cafés, hotels and promotional buyers. Using decal, pad and stamp techniques with fired-on, dishwasher-durable results, we turn stock or bespoke ceramics into fully branded product, with low MOQs, fast sampling and FDA/LFGB certified production.",
+    "ADA Ceramics applies custom logo printing to ceramic tableware and drinkware for brands, cafés, hotels and promotional buyers. Using decal, pad and stamp techniques, we turn stock or bespoke ceramics into branded products. Third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date are available on request.",
   seo: {
     h2: "Durable Custom Logo Printing for Branded Ceramics",
     procurementScenario:
@@ -815,7 +815,7 @@ const oemLogoPrinting: L2Config = {
     customService:
       "We handle artwork setup, colour matching to brand standards, full-wrap and multi-position printing, and gold/metallic decals where required. Dedicated project managers guide proof approval, sampling and pre-production sign-off, while low minimum order quantities let emerging brands launch branded ranges without overcommitting. Combine logo printing with custom glaze, shape or packaging for a complete private-label program.",
     qualityLogistics:
-      "All branded production runs under strict QC with FDA and LFGB certification, dishwasher-durability testing and reinforced export packaging. Our team manages documentation, compliance and worldwide shipping from Chaozhou, China on flexible FOB and CIF terms, keeping branded launches on schedule.",
+      "All branded production runs under strict QC with third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request, dishwasher-durability testing and reinforced export packaging. Our team manages documentation, compliance and worldwide shipping from Chaozhou, China on flexible FOB and CIF terms, keeping branded launches on schedule.",
     siloGuide:
       "Building a complete custom program? Explore our Custom Glaze & Color, New Mold Development and OEM & ODM Project Case Studies sub-categories within the OEM Custom Ceramics Silo, or browse the Dinnerware, Bakeware and Table Decor & Drinkware Silos for stock ranges to brand.",
   },
@@ -840,7 +840,7 @@ const oemLogoPrinting: L2Config = {
     },
     {
       q: "What is the MOQ for custom logo printing?",
-      a: "Logo printing on stock shapes typically starts from 500–1,000 pieces per design, with fully custom branded programs generally from 1,000–3,000 pieces depending on requirements.",
+      a: "Stock items start at 500 pieces. Custom OEM projects start at 1,000-3,000 pieces, depending on the project requirements.",
     },
     {
       q: "Can you match our exact brand colours?",
@@ -863,12 +863,12 @@ const oemGlazeColor: L2Config = {
   h1: "Custom Glaze & Color Development for Private-Label Ceramics",
   metaTitle: "Custom Glaze & Color Development | Bespoke Ceramic Finishes",
   metaDescription:
-    "Bespoke glaze and colour development from a Chaozhou OEM ceramic factory. Signature colour matching, reactive and matte glazes for private-label tableware. Low MOQ, FDA/LFGB certified, fast sampling.",
+    "Bespoke glaze and colour development from a Chaozhou OEM ceramic factory. Signature colour matching, reactive and matte glazes for private-label tableware. Low MOQ, third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request, fast sampling.",
   metaKeywords:
     "custom glaze development, ceramic color matching, bespoke glaze factory, reactive glaze OEM, matte glaze tableware, custom color ceramics manufacturer, Pantone glaze matching, signature brand color ceramics, lead-free glaze development, OEM ODM glaze service",
   bannerImage: "/custom-color-glaze-ceramic.webp",
   intro:
-    "ADA Ceramics develops bespoke glazes and signature colours for private-label ceramic ranges. From brand-matched solid colours to reactive, matte, speckled and gradient effects, our in-house glaze lab formulates food-safe finishes engineered for consistency across production, with low MOQs, fast sampling and FDA/LFGB certified results.",
+    "ADA Ceramics develops bespoke glazes and signature colours for private-label ceramic ranges, including brand-matched solid colours and reactive, matte, speckled and gradient effects. Third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date are available on request.",
   seo: {
     h2: "Bespoke Glaze & Color Development Engineered for Consistency",
     procurementScenario:
@@ -876,7 +876,7 @@ const oemGlazeColor: L2Config = {
     customService:
       "We match colours to brand standards, develop new glaze effects from references or samples, and balance aesthetics with manufacturability and compliance before tooling. Dedicated project managers guide glaze trials, sampling and pre-production sign-off, while low minimum order quantities let emerging brands launch a signature finish. Combine custom glaze with logo printing, new molds and packaging for a complete private-label program.",
     qualityLogistics:
-      "All custom-glaze production runs under strict QC with FDA and LFGB certification, lead and cadmium safety testing, batch colour control and reinforced export packaging. We manage documentation, compliance and worldwide shipping from Chaozhou, China on flexible FOB and CIF terms.",
+      "All custom-glaze production runs under strict QC with third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request, lead and cadmium safety testing, batch colour control and reinforced export packaging. We manage documentation, compliance and worldwide shipping from Chaozhou, China on flexible FOB and CIF terms.",
     siloGuide:
       "Building a complete custom program? Explore our Custom Logo Printing, New Mold Development and OEM & ODM Project Case Studies sub-categories within the OEM Custom Ceramics Silo, or browse the Dinnerware, Bakeware and Table Decor & Drinkware Silos for stock ranges to customize.",
   },
@@ -900,8 +900,8 @@ const oemGlazeColor: L2Config = {
       a: "We develop solid colours plus reactive, gradient, matte, satin, speckled and textured effects, all engineered to be food-safe and repeatable across production.",
     },
     {
-      q: "Are custom glazes food-safe and certified?",
-      a: "Yes. All custom glazes are FDA and LFGB certified, lead and cadmium safe, and batch-tested for colour consistency and compliance.",
+      q: "Which third-party food-contact reports can you provide for custom glazes?",
+      a: "Yes. All custom glazes are third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request, lead and cadmium safe, and batch-tested for colour consistency and compliance.",
     },
     {
       q: "What is the MOQ for custom glaze development?",
@@ -924,12 +924,12 @@ const oemMoldDevelopment: L2Config = {
   h1: "New Mold Development for Exclusive Ceramic Shapes & Tooling",
   metaTitle: "New Mold Development | Custom Ceramic Tooling & Shapes",
   metaDescription:
-    "Custom ceramic mold and tooling development from a Chaozhou OEM factory. Exclusive shapes engineered from your drawings or samples for proprietary private-label designs. Low MOQ, FDA/LFGB certified.",
+    "Custom ceramic mold and tooling development from a Chaozhou OEM factory. Exclusive shapes engineered from your drawings or samples for proprietary private-label designs. Low MOQ, third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request.",
   metaKeywords:
     "new mold development, custom ceramic tooling, ceramic mold factory, bespoke ceramic shapes, proprietary design OEM, custom shape ceramics manufacturer, ceramic product development, made-to-order ceramic mold, ODM ceramic design service, low MOQ custom mold",
   bannerImage: "/ceramic-manufacturer.webp",
   intro:
-    "ADA Ceramics develops new molds and tooling to bring exclusive ceramic shapes to life. From your drawings, CAD or physical samples, our in-house tooling team engineers proprietary designs for manufacturability, producing approved pre-production samples before bulk, with low MOQs and FDA/LFGB certified production.",
+    "ADA Ceramics develops new molds and tooling from drawings, CAD files or physical samples to create custom ceramic shapes. Third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date are available on request.",
   seo: {
     h2: "Exclusive New Mold & Tooling Development from Concept to Production",
     procurementScenario:
@@ -937,7 +937,7 @@ const oemMoldDevelopment: L2Config = {
     customService:
       "We provide design-for-manufacture review, 3D prototyping, master mold and production tooling creation, and approved pre-production sampling. Dedicated project managers guide each milestone from concept to sign-off, while low minimum order quantities make bespoke development viable for emerging brands. Combine new molds with custom glaze, logo printing and packaging for a complete private-label program.",
     qualityLogistics:
-      "All tooling and production runs under strict QC with FDA and LFGB certification, dimensional inspection and reinforced export packaging. With in-house tooling and 30+ years of experience, we manage documentation, compliance and worldwide shipping from Chaozhou, China on flexible FOB and CIF terms.",
+      "All tooling and production runs under strict QC with third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request, dimensional inspection and reinforced export packaging. With in-house tooling, we manage documentation, compliance and worldwide shipping from Chaozhou, China on flexible FOB and CIF terms.",
     siloGuide:
       "Building a complete custom program? Explore our Custom Logo Printing, Custom Glaze & Color and OEM & ODM Project Case Studies sub-categories within the OEM Custom Ceramics Silo, or browse the Dinnerware, Bakeware and Table Decor & Drinkware Silos for stock ranges.",
   },
@@ -985,12 +985,12 @@ const oemCaseStudies: L2Config = {
   h1: "OEM & ODM Project Case Studies | Proven Private-Label Ceramics",
   metaTitle: "OEM & ODM Ceramic Case Studies | Private-Label Projects",
   metaDescription:
-    "Explore OEM/ODM ceramic project case studies from a Chaozhou factory. Proven private-label tableware, drinkware and decor programs delivered for global brands and Horeca buyers. Low MOQ, FDA/LFGB certified.",
+    "Explore OEM/ODM ceramic project case studies from a Chaozhou factory. Proven private-label tableware, drinkware and decor programs delivered for global brands and Horeca buyers. Low MOQ, third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request.",
   metaKeywords:
     "OEM ceramic case studies, ODM project examples, private label tableware projects, custom ceramics portfolio, ceramic manufacturer China, branded ceramic projects, private label packaging ceramics, hotel restaurant OEM projects, contract ceramic manufacturing examples, trusted ceramic OEM partner",
   bannerImage: "/custom-ceramic-tableware-packaging-labeling-services.webp",
   intro:
-    "ADA Ceramics has delivered private-label ceramic programs for global retail brands, café and hotel groups and gift companies. These OEM/ODM case studies showcase how we take projects from concept through tooling, custom glaze, logo printing and packaging to shelf-ready production, with low MOQs and FDA/LFGB certified manufacturing.",
+    "ADA Ceramics supports private-label ceramic programs for retail, café, hotel and gift buyers. OEM/ODM project scope can include tooling, custom glaze, logo printing and packaging. Third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date are available on request.",
   seo: {
     h2: "Proven OEM & ODM Ceramic Programs Delivered Worldwide",
     procurementScenario:
@@ -998,7 +998,7 @@ const oemCaseStudies: L2Config = {
     customService:
       "Every program is supported by in-house design, tooling and a dedicated project manager guiding artwork, sampling and pre-production sign-off. Low minimum order quantities let emerging brands launch, while our experience de-risks complex multi-component collections. Use these examples as a starting point, then tailor a program with custom logo printing, glaze, new molds and packaging.",
     qualityLogistics:
-      "All featured programs were produced under strict QC with FDA and LFGB certification, batch inspection and reinforced export packaging. With 30+ years of experience, we manage documentation, compliance and worldwide shipping from Chaozhou, China on flexible FOB and CIF terms.",
+      "All featured programs were produced under strict QC with third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request, batch inspection and reinforced export packaging. we manage documentation, compliance and worldwide shipping from Chaozhou, China on flexible FOB and CIF terms.",
     siloGuide:
       "Ready to start your own program? Explore our Custom Logo Printing, Custom Glaze & Color and New Mold Development sub-categories within the OEM Custom Ceramics Silo, or browse the Dinnerware, Bakeware and Table Decor & Drinkware Silos for stock ranges to customize.",
   },

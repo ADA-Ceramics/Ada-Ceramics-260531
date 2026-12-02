@@ -16,20 +16,20 @@ import HomeJsonLd from "@/components/home/HomeJsonLd"
 
 // 首页 Meta：均衡覆盖 dinnerware / bakeware / table decor drinkware / OEM custom ceramics 四大核心词根
 // 关键词分层：大流量采购根词（wholesale/bulk/supplier/manufacturer/factory）+ 高转化定制词（OEM/ODM/custom logo/private label）
-// + 场景词（restaurant/hotel/café/Horeca）+ 信任词（FDA/LFGB/low MOQ）
+// + 场景词（restaurant/hotel/café/Horeca）+ 信任词（test-report availability/low MOQ）
 export const metadata: Metadata = {
   title:
     "Wholesale Custom Ceramic Tableware Manufacturer | Dinnerware, Bakeware, Decor Drinkware & OEM/ODM | ADA Ceramics",
   description:
-    "ADA Ceramics is a factory-direct wholesale custom ceramic tableware manufacturer and OEM/ODM supplier for restaurants, hotels, cafés and global brands. Bulk ceramic dinnerware, oven-safe bakeware, table decor drinkware and full private-label custom ceramics with custom logo printing, glaze & color matching and new mold development. FDA & LFGB certified, low MOQ, worldwide shipping from Chaozhou, China.",
+    "ADA Ceramics is the brand of Chaozhou Ada Ceramics Co., Ltd., registered on 2022-11-10. Production roots trace to a family ceramic workshop founded in 1990. Based in Chaozhou, Guangdong, China, the company offers ceramic dinnerware, bakeware, drinkware and OEM/ODM customization. Third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request.",
   keywords:
-    "wholesale ceramic tableware manufacturer, custom ceramic tableware supplier, bulk ceramic dinnerware, ceramic dinnerware supplier, wholesale ceramic bakeware manufacturer, custom ceramic mugs wholesale, ceramic mug manufacturer, OEM ceramics manufacturer, ODM ceramics factory, private label ceramics, custom logo ceramics, FDA LFGB ceramic factory, restaurant hotel tableware supplier, Horeca ceramic tableware, ceramic tableware factory China",
+    "wholesale ceramic tableware manufacturer, custom ceramic tableware supplier, bulk ceramic dinnerware, ceramic dinnerware supplier, wholesale ceramic bakeware manufacturer, custom ceramic mugs wholesale, ceramic mug manufacturer, OEM ceramics manufacturer, ODM ceramics factory, private label ceramics, custom logo ceramics, ceramic food-contact test reports, restaurant hotel tableware supplier, Horeca ceramic tableware, ceramic tableware factory China",
   robots: "index, follow",
   alternates: { canonical: "https://www.adaceramics.com/en" },
   openGraph: {
     title: "Premium Ceramic Tableware for Global Horeca & Retail",
     description:
-      "Factory-direct bulk ceramic dinnerware, oven-safe bakeware, table decor drinkware and full OEM/ODM custom ceramics with custom logo printing and private-label service. FDA & LFGB certified, low MOQ, worldwide shipping.",
+      "ADA Ceramics produces ceramic dinnerware, bakeware and drinkware and offers OEM/ODM customization. Third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request.",
     type: "website",
   },
 }

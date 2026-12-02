@@ -33,8 +33,8 @@ export function SiloL3Related({
             More Wholesale {l2Label} Products
           </h2>
           <p className="text-muted-foreground max-w-2xl">
-            Explore other {l2Label.toLowerCase()} from the same collection — all
-            factory-direct, FDA/LFGB certified and available for OEM customization.
+            Explore other {l2Label.toLowerCase()} from the same collection. OEM customization is available.
+            Third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date are available on request.
           </p>
         </div>
 

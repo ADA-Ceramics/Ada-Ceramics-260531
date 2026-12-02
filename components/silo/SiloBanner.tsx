@@ -14,7 +14,7 @@ interface SiloBannerProps {
 
 const sellingPoints = [
   { icon: Layers, title: "Low MOQ" },
-  { icon: ShieldCheck, title: "FDA/LFGB Certified" },
+  { icon: ShieldCheck, title: "Food-contact Test Reports" },
   { icon: Settings, title: "Custom OEM/ODM" },
   { icon: Zap, title: "Fast Delivery" },
 ]

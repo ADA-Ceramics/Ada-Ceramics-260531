@@ -9,7 +9,7 @@ interface HomeFaqProps {
 const FAQS = [
   {
     q: "What ceramic products do you supply for wholesale buyers?",
-    a: "We manufacture four core lines: wholesale ceramic dinnerware (plates, bowls and sets), oven-safe bakeware, table decor drinkware (mugs, vases and jars) and full OEM custom ceramics, all FDA & LFGB certified for global Horeca and retail buyers.",
+    a: "We manufacture ceramic dinnerware, oven-safe bakeware, table decor drinkware and OEM custom ceramics. Third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date are available on request.",
   },
   {
     q: "What is your minimum order quantity (MOQ)?",
@@ -52,21 +52,15 @@ export default function HomeFaq({ locale }: HomeFaqProps) {
           </h2>
         </div>
 
-        <div className="space-y-4">
+        <div className="flex flex-col gap-4">
           {FAQS.map((faq) => (
-            <details
+            <article
               key={faq.q}
-              className="group rounded-xl border border-[#e7e2d8] bg-white px-5 py-4 [&_summary::-webkit-details-marker]:hidden"
+              className="rounded-xl border border-[#e7e2d8] bg-white px-5 py-4"
             >
-              <summary className="flex cursor-pointer items-center justify-between gap-4 font-medium text-[#1a1a2e]">
-                {faq.q}
-                <ArrowRight
-                  className="w-4 h-4 shrink-0 text-[#8b7355] transition-transform group-open:rotate-90"
-                  aria-hidden="true"
-                />
-              </summary>
+              <h3 className="font-medium text-[#1a1a2e]">{faq.q}</h3>
               <p className="mt-3 text-sm text-[#6b6862] leading-relaxed">{faq.a}</p>
-            </details>
+            </article>
           ))}
         </div>
 

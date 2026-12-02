@@ -24,9 +24,9 @@ interface FactoryClientProps {
 /** 3. 工厂核心数据 */
 const FACTORY_STATS = [
   { icon: Building2, value: "5,000 m2", label: "Production Base" },
-  { icon: Users, value: "100", label: "Production Team" },
+  { icon: Users, value: "100", label: "Employees" },
   { icon: Cog, value: "3", label: "Production Lines" },
-  { icon: PackageCheck, value: "500 pcs", label: "MOQ per Design" },
+  { icon: PackageCheck, value: "500 pcs", label: "Stock MOQ" },
 ]
 
 /** 4. 车间实拍画廊 */
@@ -50,33 +50,18 @@ const PROCESS = [
 const QC_POINTS = [
   "Incoming raw-material verification",
   "In-process dimensional and glaze checks",
-  "Third-party food-contact testing (FDA / LFGB) with report numbers",
+  "Third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request",
   "Lead and cadmium migration checks against applicable limits",
   "Pre-shipment batch inspection with records per order",
   "Batch traceability for every order",
 ]
 
-/** 6. 合规与检测（不再自称 certified，改为可举证表述） */
+/** 6. Food-contact test documentation */
 const CERTS = [
   {
-    name: "FDA",
-    full: "FDA food-contact compliance",
-    desc: "Third-party test report with number, issuing lab and date on request. FDA does not issue certificates for ceramics.",
-  },
-  {
-    name: "LFGB",
-    full: "LFGB food-contact compliance",
-    desc: "Tested by an accredited laboratory against German food-contact requirements. Report available on request.",
-  },
-  {
-    name: "Sedex",
-    full: "Third-party social-compliance audit",
-    desc: "Scheduled audits hosted at our Chaozhou facility. Report and audit date supplied on request.",
-  },
-  {
-    name: "BSCI",
-    full: "Social-compliance support",
-    desc: "We support third-party social-compliance audits. We do not claim certification without a current report.",
+    name: "FDA / LFGB",
+    full: "Third-party food-contact test reports",
+    desc: "with report number, issuing lab and test date on request."
   },
 ]
 
@@ -84,13 +69,13 @@ const CERTS = [
 const CAPACITY = [
   {
     icon: Boxes,
-    title: "Bulk Order Capacity",
-    desc: "Our current output is 80,000 pcs/month. We confirm a realistic production slot in writing before deposit.",
+    title: "Batch Inspection Records",
+    desc: "Batch inspection records are kept for every order. Project-specific production schedules are confirmed in writing.",
   },
   {
     icon: Cog,
     title: "OEM / ODM Production",
-    desc: "Custom logos, glaze matching and mold development on our own line; additional processes coordinated with long-term partner workshops.",
+    desc: "Custom OEM projects start at 1,000-3,000 pieces, depending on the project requirements.",
   },
   {
     icon: PackageCheck,
@@ -100,8 +85,8 @@ const CAPACITY = [
 ]
 
 /** 8. 验厂 & 批发服务 */
-const AUDIT_SERVICES = [
-  "Scheduled third-party audits and live video walkthroughs",
+const FACTORY_SERVICES = [
+  "Third-party food-contact test reports available on request",
   "Sample development & pre-production approval",
   "Dedicated export & documentation team",
   "FOB / CIF flexible shipping terms from Chaozhou, China",
@@ -113,24 +98,24 @@ const FAQS: SiloFaqItem[] = [
     a: "We operate our own forming, glazing and inspection lines in Chaozhou and coordinate additional processes with long-term partner workshops. We will tell you which facility produces your specific order and welcome a live video walkthrough.",
   },
   {
-    q: "How long has ADA Ceramics been established?",
-    a: "Chaozhou Ada Ceramics Co., Ltd. was registered in 2022. Our production roots go back to a family ceramic workshop founded in 1990 in Chaozhou. The workshop is our origin; the company is the entity that signs your contract.",
+    q: "When was Chaozhou Ada Ceramics Co., Ltd. registered?",
+    a: "Chaozhou Ada Ceramics Co., Ltd. (registration number 91445103MAC46QQ284) was registered on 2022-11-10. ADA Ceramics' production roots trace to a family ceramic workshop founded in 1990 in Chaozhou.",
   },
   {
     q: "Where is the ADA Ceramics factory located?",
-    a: "Our 5,000 m2 production base is in Chaozhou, Guangdong, China. We welcome scheduled visits and live video walkthroughs with the date visible on camera.",
+    a: "Our 5,000 m2 production base is in Chaozhou, Guangdong, China, with 3 production lines and a team of 100 employees.",
   },
   {
-    q: "Can I arrange a factory visit or audit?",
-    a: "Yes. Contact us with your preferred time (we work in GMT+8) and we will arrange a walkthrough or host a third-party audit at the facility.",
+    q: "Can I arrange a factory visit?",
+    a: "Yes. Contact us with your preferred time (we work in GMT+8) and we will arrange a visit or live video walkthrough.",
   },
   {
-    q: "What is your bulk order and OEM production capacity?",
-    a: "Stock items start at 500 pcs per design; custom OEM projects at 1,000–3,000 pcs. Our current output is 【填入真实月产能】. We confirm a realistic production slot in writing before you pay a deposit.",
+    q: "What are your stock and custom OEM minimum order quantities?",
+    a: "Stock items start at 500 pieces. Custom OEM projects start at 1,000-3,000 pieces, depending on the project requirements.",
   },
   {
-    q: "Which quality and food-safety certifications do you hold?",
-    a: "We supply third-party test reports for FDA and LFGB food-contact compliance, with report numbers you can verify with the issuing laboratory. We do not describe an audit as certified unless the report is current.",
+    q: "Which third-party food-contact test reports are available?",
+    a: "We can provide third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request.",
   },
 ]
 
@@ -164,8 +149,8 @@ export function FactoryClient({ locale }: FactoryClientProps) {
                 ADA Ceramics Factory | Ceramic Tableware Production in Chaozhou, China
               </h1>
               <p className="mt-6 text-lg text-muted-foreground leading-relaxed text-pretty">
-                A 5,000 m2 production base in Chaozhou with 3 production lines and a 100-person team,
-                supplying hotel, restaurant and private-label buyers with documented QC and OEM/ODM programs.
+                A 5,000 m2 production base in Chaozhou, Guangdong, China, with 3 production lines
+                and a team of 100 employees. Stock MOQ starts at 500 pieces; custom OEM projects start at 1,000-3,000 pieces.
               </p>
               <div className="mt-8 flex flex-wrap gap-4">
                 <Link
@@ -327,22 +312,21 @@ export function FactoryClient({ locale }: FactoryClientProps) {
         </div>
       </section>
 
-      {/* 8. Factory Audit & Bulk Wholesale Service */}
+      {/* 8. Factory Documentation & Bulk Wholesale Service */}
       <section className="py-16 lg:py-20 bg-[#1a1a2e] text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <div>
             <div className="flex items-center gap-3 mb-5">
               <ShieldCheck className="w-7 h-7 text-[#c9a87c]" aria-hidden="true" />
               <h2 className="font-serif text-2xl sm:text-3xl text-balance">
-                Factory Audit &amp; Bulk Wholesale Service
+                Factory Documentation &amp; Bulk Wholesale Service
               </h2>
             </div>
             <p className="text-white/70 leading-relaxed mb-6">
-              From audit support to dedicated export documentation, we make large-scale sourcing
-              transparent and dependable for global buyers.
+              We provide order documentation and third-party food-contact test reports (FDA / LFGB) on request.
             </p>
             <ul className="space-y-3">
-              {AUDIT_SERVICES.map((s) => (
+              {FACTORY_SERVICES.map((s) => (
                 <li key={s} className="flex items-start gap-3">
                   <CheckCircle2 className="w-5 h-5 text-[#c9a87c] shrink-0 mt-0.5" aria-hidden="true" />
                   <span className="text-white/90">{s}</span>
@@ -353,7 +337,7 @@ export function FactoryClient({ locale }: FactoryClientProps) {
           <div className="relative aspect-[4/3] rounded-2xl overflow-hidden">
             <Image
               src="/factory-monitoring-system.webp"
-              alt="ADA Ceramics factory audit and bulk wholesale production management system"
+              alt="ADA Ceramics factory documentation and bulk wholesale production management system"
               fill
               className="object-cover"
               sizes="(max-width: 1024px) 100vw, 50vw"

@@ -49,7 +49,7 @@ export function getOemServices(locale: string): OemService[] {
 /** 全站统一核心卖点标签 */
 export const L3_SELLING_POINTS = [
   "Low MOQ",
-  "LFGB & FDA Certified",
+  "Food-contact test reports (FDA / LFGB) available on request",
   "Oven Safe",
   "Custom Logo Available",
 ] as const
@@ -70,8 +70,8 @@ export function buildSpecifications(
     { label: "Capacity / Size", value: "Multiple sizes available on request" },
     { label: "Glaze", value: "Food-safe glaze; custom colors available" },
     { label: "Temperature", value: "Oven, microwave & dishwasher safe" },
-    { label: "Certification", value: "FDA & LFGB food-contact certified" },
-    { label: "MOQ", value: "From 500 pcs per design (lower for stock items)" },
+    { label: "Food-contact documentation", value: "Third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request" },
+    { label: "MOQ", value: "Stock items: 500 pcs; custom OEM: 1,000-3,000 pcs" },
     { label: "Customization", value: `Logo printing, glaze & shape OEM for ${kw}` },
     { label: "Packaging", value: "Standard export carton; gift box optional" },
   ]
@@ -85,7 +85,7 @@ export function buildFeatures(detail: L3Detail, l2: L2Config): string[] {
   return [
     `Factory-direct wholesale ${kw} with transparent, competitive pricing`,
     "Thermal-shock resistant, chip-resistant high-fired ceramic body",
-    "Food-safe, FDA & LFGB certified glazes for commercial use",
+    "Third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request",
     "Full OEM/ODM: custom logo, glaze color, shape and gift packaging",
     "Stackable, space-efficient design suited to busy Horeca service",
   ]
@@ -146,7 +146,7 @@ export function buildFaqs(detail: L3Detail, l2: L2Config): SiloFaqItem[] {
   const productFaqs: SiloFaqItem[] = [
     {
       q: `What is the MOQ for custom logo ${kw}?`,
-      a: `Custom-branded ${name.toLowerCase()} typically starts at 500–1,000 pieces per design, with lower MOQs available on in-stock items. Send your artwork and target quantity for an exact quote.`,
+      a: `Stock items start at 500 pieces; custom OEM projects start at 1,000-3,000 pieces. Send your artwork and target quantity for an exact quote. Contact us for a project-specific quote.`,
     },
     {
       q: `Are these ceramic ${kw} dishwasher and oven safe?`,
@@ -157,8 +157,8 @@ export function buildFaqs(detail: L3Detail, l2: L2Config): SiloFaqItem[] {
       a: `Absolutely. We support mixed glaze colors and assorted sizes within a single production run, subject to per-variant minimums—ideal for building a coordinated tabletop range.`,
     },
     {
-      q: `Do you provide FDA / LFGB certification for ${kw}?`,
-      a: `All food-contact ${name.toLowerCase()} are produced with FDA and LFGB certified glazes, and we can supply test reports to support customs clearance and retail compliance.`,
+      q: `What food-contact test documentation is available for ${kw}?`,
+      a: `Third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date are available on request.`,
     },
   ]
 

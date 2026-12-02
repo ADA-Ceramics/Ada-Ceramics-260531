@@ -45,19 +45,19 @@ const BLOG_FAQS = [
   },
   {
     q: "What is the minimum order quantity (MOQ)?",
-    a: "Custom ceramic MOQ usually starts from a few hundred to a few thousand pieces per design depending on shape, glaze and decoration. We offer flexible minimums for new brands and scalable volume pricing for established buyers.",
+    a: "Stock items start at 500 pieces. Custom OEM projects start at 1,000-3,000 pieces, depending on the project requirements.",
   },
   {
     q: "What about the lead time for mass production?",
     a: "Standard bulk orders typically ship within 30-45 days after sample approval, while custom OEM projects vary by mold and decoration complexity. We confirm exact timelines with every quote and keep you updated through production.",
   },
   {
-    q: "What certificates do you have?",
-    a: "Our tableware is produced with food-safe, FDA and LFGB certified glazes, and we support additional compliance testing such as California Prop 65 and reach on request for retail and Horeca buyers worldwide.",
+    q: "Which food-contact test reports can you provide?",
+    a: "For food-contact documentation, we can provide third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request.",
   },
   {
     q: "Where is your factory located? How can I visit?",
-    a: "Our factory is located in China's main ceramic production cluster. We welcome scheduled factory visits and audits, and also provide virtual video tours and third-party inspection support for overseas buyers.",
+    a: "Our factory is located in Chaozhou, Guangdong, China. We welcome scheduled factory visits and virtual video walkthroughs. Third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date are available on request.",
   },
 ]
 

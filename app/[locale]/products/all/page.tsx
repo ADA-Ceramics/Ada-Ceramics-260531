@@ -28,7 +28,7 @@ export function generateMetadata(): Metadata {
   const title =
     "All Products | Wholesale Ceramic Tableware Manufacturer & OEM/ODM Supplier | ADA Ceramics"
   const description =
-    "Browse all ADA Ceramics product collections in one place — wholesale dinnerware, oven-safe bakeware, table decor & drinkware and full OEM/ODM custom ceramics. Factory-direct, low MOQ, FDA/LFGB certified."
+    "Browse ADA Ceramics wholesale dinnerware, bakeware, table decor and drinkware, plus OEM/ODM custom ceramics. Stock MOQ starts at 500 pieces; custom OEM projects start at 1,000-3,000 pieces. Third-party food-contact test reports (FDA / LFGB) with report number, issuing lab and test date on request."
 
   return {
     title,
