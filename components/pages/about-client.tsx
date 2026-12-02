@@ -31,10 +31,10 @@ const MILESTONES = ["1990", "2008", "2012", "2015", "2022", "2024"]
 
 /** 企业核心实力 */
 const STRENGTHS = [
-  { icon: Building2, label: "5,000 m2", desc: "Production base in Chaozhou, Guangdong, China." },
-  { icon: Users, label: "50-100 person team", desc: "Production, quality inspection and export coordination." },
-  { icon: Globe, label: "3 production lines", desc: "Ceramic production operations in Chaozhou." },
-  { icon: ShieldCheck, label: "500 pcs stock MOQ", desc: "Custom OEM projects typically start at 1,000-3,000 pieces." },
+  { icon: Building2, label: "5,000 sqm", desc: "Modern manufacturing base in Chaozhou, China's ceramic capital." },
+  { icon: Users, label: "100 Employees", desc: "Skilled craftspeople, QC inspectors and trade specialists." },
+  { icon: Globe, label: "50+ Countries", desc: "Reliable export experience across Europe, North America and beyond." },
+  { icon: ShieldCheck, label: "FDA & LFGB", desc: "Food-safe compliance verified for international procurement." },
 ]
 
 /** 经营理念 */
