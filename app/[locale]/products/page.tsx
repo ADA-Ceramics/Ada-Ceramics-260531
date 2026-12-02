@@ -18,6 +18,20 @@ export const metadata: Metadata = {
     description: "Factory direct ceramic tableware for restaurants, hotels and catering businesses.",
     type: "website",
   },
+  alternates: {
+    canonical: "https://www.adaceramics.com/en/products",
+    languages: {
+      en: "https://www.adaceramics.com/en/products",
+      es: "https://www.adaceramics.com/es/products",
+      fr: "https://www.adaceramics.com/fr/products",
+      de: "https://www.adaceramics.com/de/products",
+      pt: "https://www.adaceramics.com/pt/products",
+      it: "https://www.adaceramics.com/it/products",
+      nl: "https://www.adaceramics.com/nl/products",
+      ja: "https://www.adaceramics.com/ja/products",
+      "x-default": "https://www.adaceramics.com/en/products",
+    },
+  },
 }
 
 // ============================================================
