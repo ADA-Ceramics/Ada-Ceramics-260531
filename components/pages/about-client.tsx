@@ -122,7 +122,7 @@ export function AboutClient({ locale }: AboutClientProps) {
                 About ADA Ceramics | Professional Ceramic Tableware Manufacturer &amp; Supplier
               </h1>
               <p className="mt-6 text-lg text-muted-foreground leading-relaxed text-pretty">
-                A trusted, manufacturer-backed ceramic brand with 30+ years of heritage — partnering with global businesses through reliable
+                A trusted, manufacturer-backed ceramic brand with 30+ years of ceramic craftsmanship from our family workshop — partnering with global businesses through reliable
                 <br className="hidden lg:block" />{" "}
                 supply, certified quality and dedicated service.
               </p>
